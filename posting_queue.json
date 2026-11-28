@@ -1,7 +1,7 @@
 {
   "created_at": "2026-11-28T06:33:49.663872-06:00",
   "total_inmates": 13,
-  "posted_count": 2,
+  "posted_count": 3,
   "inmates": [
     {
       "data": {
@@ -43,8 +43,8 @@
         "Source_URL": "https://bringmethenews.com/minnesota-news/st-cloud-man-sentenced-to-40-years-in-prison-for-killing-his-pregnant-ex",
         "Reel_File": "reels/mugshot_ABDIRISAAQ_SALEEBAAN_MOHAMED.mp4"
       },
-      "posted": false,
-      "posted_at": null
+      "posted": true,
+      "posted_at": "2026-11-28T13:57:33.247076-06:00"
     },
     {
       "data": {
