@@ -1,37 +1,8 @@
 {
-  "created_at": "2026-11-29T06:46:33.184912-06:00",
-  "total_inmates": 12,
-  "posted_count": 5,
+  "created_at": "2026-11-30T08:43:21.521744-06:00",
+  "total_inmates": 13,
+  "posted_count": 3,
   "inmates": [
-    {
-      "id": 1,
-      "data": {
-        "Full Name": "ABDIRISAAQ, SALEEBAAN MOHAMED",
-        "Charge 1": "2ND-DEGREE MURDER",
-        "Bail": "",
-        "Mugshot_File": "mugshots/mugshot_ABDIRISAAQ_SALEEBAAN_MOHAMED.jpg",
-        "Severity": "",
-        "Booking_Date": "11/27/2026",
-        "Description": "Saleebaan Mohamed Abdirisaaq stabbed his former partner multiple times.",
-        "Story": "A St. Cloud man has been sentenced to 40 years in prison in the murder of his pregnant ex-girlfriend last year.\n\nSaleebaan Mohamed Abdirisaaq was sentenced on Wednesday after previously pleading guilty to two counts of 2nd-degree murder, including with intent, and 2nd-degree murder of an unborn child.\n\nHe receive consecutive 20-year sentences for the crime, which was reported on Sept. 23, 2025 at a home on the 1000 block of Germain Street East. Abdirisaaq repeatedly stabbed 24-year-old Falus A. Ali, who was pregnant at the time and was also the mother of another child by Abdirisaaq.\n\nThe pair had previously been in a romantic relationship but no longer were, with Abdirisaaq inflicting horrific stabbing injuries to Ali’s arm, neck and chest.\n\nThe case was prosecuted by Attorney General Keith Ellison’s office at the request of the Benton County Attorney.\n\n“I’m keeping the friends and family of Abdirisaaq’s victim in my prayers today,” said Attorney General Ellison. “I hope today’s sentencing can provide some small measure of solace to them. I’m grateful to the St. Cloud Police Department and Minnesota Bureau of Criminal Apprehension for investigating this heinous crime, and I will continue to partner with law enforcement to hold accountable those who harm their fellow Minnesotans.”\n\nIf you know anyone who is affected by domestic violence, you can find more information on services available here, via the Minnesota DPS. You can also call the Day One Crisis Hotline at 1-866-223-1111.",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/st-cloud-man-sentenced-to-40-years-in-prison-for-killing-his-pregnant-ex"
-      },
-      "posted": true,
-      "posted_at": "2026-11-28T13:57:33.247076-06:00"
-    },
-    {
-      "data": {
-        "Full Name": "MILLER, JAMES GRANT DANIEL",
-        "Charge 1": "DEPARTMENT OF CORRECTIONS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_MILLER_JAMES_GRANT_DANIEL.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "11/28/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-11-28T19:14:12.117978-06:00",
-      "id": 2
-    },
     {
       "data": {
         "Full Name": "BELL, ISAIAH MICHAEL",
@@ -39,12 +10,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_BELL_ISAIAH_MICHAEL.jpg",
         "Severity": "",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_BELL_ISAIAH_MICHAEL.mp4"
+        "Booking_Date": "11/29/2026"
       },
       "posted": true,
       "posted_at": "2026-11-29T14:25:03.304825-06:00",
-      "id": 3
+      "id": 1
     },
     {
       "data": {
@@ -53,12 +23,11 @@
         "Bail": "$0.00 NO BAIL REQUIRED",
         "Mugshot_File": "mugshots/mugshot_ROSE_SHANNON_DONA.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_ROSE_SHANNON_DONA.mp4"
+        "Booking_Date": "11/29/2026"
       },
       "posted": true,
       "posted_at": "2026-11-29T20:39:48.581993-06:00",
-      "id": 4
+      "id": 2
     },
     {
       "data": {
@@ -67,22 +36,49 @@
         "Bail": "$5,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_KERRIGAN_PAUL_BERNARD.jpg",
         "Severity": "Felony",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_KERRIGAN_PAUL_BERNARD.mp4"
+        "Booking_Date": "11/29/2026"
       },
       "posted": true,
       "posted_at": "2026-11-30T07:24:17.005929-06:00",
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "CHOPIN, VINCENT WILLIAM",
+        "Charge 1": "TRAFFIC - DWI - SECOND-DEGREE DRIVING WHILE IMPAIRED; 2 OR MORE AGGRAVATING FACTORS; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_CHOPIN_VINCENT_WILLIAM.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_CHOPIN_VINCENT_WILLIAM.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "Full Name": "PEREZ SANTIAGO, ALEXANDRO",
+        "Charge 1": "AGGRAVATED ROBBERY-1ST DEGREE",
+        "Bail": "$75,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_PEREZ_SANTIAGO_ALEXANDRO.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_PEREZ_SANTIAGO_ALEXANDRO.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 5
     },
     {
       "data": {
-        "Full Name": "MCCARVER, GERALD CURTIS 3RD",
-        "Charge 1": "OTHER COUNTY/FELONY",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_MCCARVER_GERALD_CURTIS_3RD.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_MCCARVER_GERALD_CURTIS_3RD.mp4"
+        "Full Name": "HUNGIAPUKO, RAHILA VOTAPWA",
+        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_HUNGIAPUKO_RAHILA_VOTAPWA.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_HUNGIAPUKO_RAHILA_VOTAPWA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -90,13 +86,13 @@
     },
     {
       "data": {
-        "Full Name": "TECPILE SANCHEZ, JOSE MANUEL",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF CONTROLLED SUBSTANCE; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ANY AMOUNT SCHEDULE I/II DRUGS/METABOLITE; NOT CANNABIS/HEMP; DRIVERS LICENSE - DRIVING WITHOUT A VALID LICENSE FOR VEHICLE CLASS OR TYPE",
-        "Bail": "$4,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_TECPILE_SANCHEZ_JOSE_MANUEL.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_TECPILE_SANCHEZ_JOSE_MANUEL.mp4"
+        "Full Name": "FEATHER, MELVIN",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$1,500.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_FEATHER_MELVIN.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_FEATHER_MELVIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -104,13 +100,13 @@
     },
     {
       "data": {
-        "Full Name": "POMBOZA CHISAG, EDWIN ALEX",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Full Name": "ZUBIA, JORGE VILLA",
+        "Charge 1": "RESTRICTED DL VIOLATION",
         "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_POMBOZA_CHISAG_EDWIN_ALEX.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_POMBOZA_CHISAG_EDWIN_ALEX.mp4"
+        "Mugshot_File": "mugshots/mugshot_ZUBIA_JORGE_VILLA.jpg",
+        "Severity": "",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_ZUBIA_JORGE_VILLA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -118,13 +114,13 @@
     },
     {
       "data": {
-        "Full Name": "STEVENS, THOMAS WILLIAM RAY",
-        "Charge 1": "DRUGS - 1ST DEGREE - SALE - 17 GRAMS OR MORE-COCAINE OR METH W/IN 90-DAY PERIOD; DRUGS - 3RD DEGREE - POSSESS 10 GRAMS OR MORE A NARCOTIC DRUG OTHER THAN HEROIN OR FENTANYL; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
-        "Bail": "$150,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_STEVENS_THOMAS_WILLIAM_RAY.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_STEVENS_THOMAS_WILLIAM_RAY.mp4"
+        "Full Name": "EAGLE, ANDRU KWSIND",
+        "Charge 1": "OBSTRUCTING LEGAL PROCESS; ASSAULT 4TH DEGREE; DISARM PEACE OFFICER",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_EAGLE_ANDRU_KWSIND.jpg",
+        "Severity": "",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_EAGLE_ANDRU_KWSIND.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -132,13 +128,13 @@
     },
     {
       "data": {
-        "Full Name": "CANAS PICHUCHO, JONATHAN VINICIO",
-        "Charge 1": "DISORDERLY CONDUCT - BRAWLING OR FIGHTING; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_CANAS_PICHUCHO_JONATHAN_VINICIO.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_CANAS_PICHUCHO_JONATHAN_VINICIO.mp4"
+        "Full Name": "SANDERFORD, PATRELL",
+        "Charge 1": "DOMESTIC ASSAULT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_SANDERFORD_PATRELL.jpg",
+        "Severity": "",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_SANDERFORD_PATRELL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -146,13 +142,13 @@
     },
     {
       "data": {
-        "Full Name": "BENAISE, SAMANTHA ROSE",
-        "Charge 1": "OTHER COUNTY/GM & MISD",
-        "Bail": "$1,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_BENAISE_SAMANTHA_ROSE.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_BENAISE_SAMANTHA_ROSE.mp4"
+        "Full Name": "ONKOBA, BRAVIN MATOGO",
+        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_ONKOBA_BRAVIN_MATOGO.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_ONKOBA_BRAVIN_MATOGO.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -160,17 +156,30 @@
     },
     {
       "data": {
-        "Full Name": "TAYLOR, ROBERT DANIEL",
-        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_TAYLOR_ROBERT_DANIEL.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "11/29/2026",
-        "Reel_File": "reels/mugshot_TAYLOR_ROBERT_DANIEL.mp4"
+        "Full Name": "ABDI, YAHYE ABDULAHI",
+        "Charge 1": "ASSAULT-2ND DEGREE",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_ABDI_YAHYE_ABDULAHI.jpg",
+        "Severity": "",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_ABDI_YAHYE_ABDULAHI.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 12
+    },
+    {
+      "data": {
+        "Full Name": "HOWARD, KIMBERLY ANN",
+        "Charge 1": "No charge listed",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_HOWARD_KIMBERLY_ANN.jpg",
+        "Booking_Date": "11/30/2026",
+        "Reel_File": "reels/mugshot_HOWARD_KIMBERLY_ANN.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 13
     }
   ]
 }
