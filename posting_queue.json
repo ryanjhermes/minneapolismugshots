@@ -1,47 +1,8 @@
 {
-  "created_at": "2026-11-30T08:43:21.521744-06:00",
-  "total_inmates": 13,
-  "posted_count": 4,
+  "created_at": "2026-12-01T16:10:17.767017-06:00",
+  "total_inmates": 11,
+  "posted_count": 1,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "BELL, ISAIAH MICHAEL",
-        "Charge 1": "WEAPONS-REMOVE/ALTER FIREARMS SERIAL NUMBER; FELON IN POSSESSION OF A FIREARM",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_BELL_ISAIAH_MICHAEL.jpg",
-        "Severity": "",
-        "Booking_Date": "11/29/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-11-29T14:25:03.304825-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "ROSE, SHANNON DONA",
-        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_ROSE_SHANNON_DONA.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "11/29/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-11-29T20:39:48.581993-06:00",
-      "id": 2
-    },
-    {
-      "data": {
-        "Full Name": "KERRIGAN, PAUL BERNARD",
-        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; BURGLARY - 3RD DEGREE - ENTERS W/OUT CONSENT WITH INTENT TO STEAL/COMMIT FELONY OR GROSS MISDEMEANOR; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 - NO",
-        "Bail": "$5,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_KERRIGAN_PAUL_BERNARD.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "11/29/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-11-30T07:24:17.005929-06:00",
-      "id": 3
-    },
     {
       "data": {
         "Full Name": "CHOPIN, VINCENT WILLIAM",
@@ -49,22 +10,63 @@
         "Bail": "$12,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_CHOPIN_VINCENT_WILLIAM.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_CHOPIN_VINCENT_WILLIAM.mp4"
+        "Booking_Date": "11/30/2026"
       },
       "posted": true,
       "posted_at": "2026-11-30T22:39:04.205745-06:00",
+      "id": 1
+    },
+    {
+      "data": {
+        "Full Name": "TALLEY, DELAUNTE LAVARIUS",
+        "Charge 1": "OTHER COUNTY/GM & MISD; GIVE PEACE OFFICER FALSE NAME/BIRTHDATE/ID CARD; DRIVERS LICENSE - DRIVING WITHOUT A VALID LICENSE FOR VEHICLE CLASS OR TYPE",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_TALLEY_DELAUNTE_LAVARIUS.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_TALLEY_DELAUNTE_LAVARIUS.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 2
+    },
+    {
+      "data": {
+        "Full Name": "NEAL, ANDREW JOHN JR",
+        "Charge 1": "FLEEING A PEACE OFFICER IN A MOTOR VEHICLE; WEAPONS; DOMESTIC ASSAULT-GM-SUBSEQUENT VIOLATION",
+        "Bail": "$20,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_NEAL_ANDREW_JOHN_JR.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_NEAL_ANDREW_JOHN_JR.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "BOYD-DAVIDSON, SAGE SHOSHANA",
+        "Charge 1": "OTHER COUNTY/GM & MISD; OBSTRUCT LEGAL PROCESS-LAWFUL EXECUTION LEGAL PROCESS",
+        "Bail": "$600.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_BOYD-DAVIDSON_SAGE_SHOSHANA.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_BOYD-DAVIDSON_SAGE_SHOSHANA.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 4
     },
     {
       "data": {
-        "Full Name": "PEREZ SANTIAGO, ALEXANDRO",
-        "Charge 1": "AGGRAVATED ROBBERY-1ST DEGREE",
-        "Bail": "$75,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_PEREZ_SANTIAGO_ALEXANDRO.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_PEREZ_SANTIAGO_ALEXANDRO.mp4"
+        "Full Name": "BARKSDALE, ARTHUR WENDELL",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_BARKSDALE_ARTHUR_WENDELL.jpg",
+        "Severity": "",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_BARKSDALE_ARTHUR_WENDELL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -72,13 +74,13 @@
     },
     {
       "data": {
-        "Full Name": "HUNGIAPUKO, RAHILA VOTAPWA",
-        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_HUNGIAPUKO_RAHILA_VOTAPWA.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_HUNGIAPUKO_RAHILA_VOTAPWA.mp4"
+        "Full Name": "EDWARDS, ELIJAH MORGAN",
+        "Charge 1": "THREATS OF VIOLENCE - RECKLESS DISREGARD RISK; CONTROLLED SUBSTANCE/NARCOTICS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_EDWARDS_ELIJAH_MORGAN.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_EDWARDS_ELIJAH_MORGAN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -86,13 +88,13 @@
     },
     {
       "data": {
-        "Full Name": "FEATHER, MELVIN",
-        "Charge 1": "OTHER COUNTY/GM & MISD",
-        "Bail": "$1,500.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_FEATHER_MELVIN.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_FEATHER_MELVIN.mp4"
+        "Full Name": "BROWN, ROSE MADELINE",
+        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_BROWN_ROSE_MADELINE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_BROWN_ROSE_MADELINE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -100,13 +102,13 @@
     },
     {
       "data": {
-        "Full Name": "ZUBIA, JORGE VILLA",
-        "Charge 1": "RESTRICTED DL VIOLATION",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_ZUBIA_JORGE_VILLA.jpg",
-        "Severity": "",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_ZUBIA_JORGE_VILLA.mp4"
+        "Full Name": "WASHINGTON, MICHELLE DENISE",
+        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$3,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_WASHINGTON_MICHELLE_DENISE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_WASHINGTON_MICHELLE_DENISE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -114,13 +116,13 @@
     },
     {
       "data": {
-        "Full Name": "EAGLE, ANDRU KWSIND",
-        "Charge 1": "OBSTRUCTING LEGAL PROCESS; ASSAULT 4TH DEGREE; DISARM PEACE OFFICER",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_EAGLE_ANDRU_KWSIND.jpg",
-        "Severity": "",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_EAGLE_ANDRU_KWSIND.mp4"
+        "Full Name": "EWING, DEVION MYKELL",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$1,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_EWING_DEVION_MYKELL.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_EWING_DEVION_MYKELL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -128,13 +130,13 @@
     },
     {
       "data": {
-        "Full Name": "SANDERFORD, PATRELL",
-        "Charge 1": "DOMESTIC ASSAULT",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_SANDERFORD_PATRELL.jpg",
-        "Severity": "",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_SANDERFORD_PATRELL.mp4"
+        "Full Name": "WARFAA, KHALID MOHAMED",
+        "Charge 1": "FLEEING A PEACE OFFICER BY A MEANS OTHER THAN A MOTOR VEHICLE; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
+        "Bail": "$300.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_WARFAA_KHALID_MOHAMED.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_WARFAA_KHALID_MOHAMED.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -142,44 +144,17 @@
     },
     {
       "data": {
-        "Full Name": "ONKOBA, BRAVIN MATOGO",
-        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_ONKOBA_BRAVIN_MATOGO.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_ONKOBA_BRAVIN_MATOGO.mp4"
+        "Full Name": "JACKSON, ALEXANDER MICHAEL",
+        "Charge 1": "OTHER COUNTY/FELONY",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_JACKSON_ALEXANDER_MICHAEL.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/01/2026",
+        "Reel_File": "reels/mugshot_JACKSON_ALEXANDER_MICHAEL.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 11
-    },
-    {
-      "data": {
-        "Full Name": "ABDI, YAHYE ABDULAHI",
-        "Charge 1": "ASSAULT-2ND DEGREE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_ABDI_YAHYE_ABDULAHI.jpg",
-        "Severity": "",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_ABDI_YAHYE_ABDULAHI.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 12
-    },
-    {
-      "data": {
-        "Full Name": "HOWARD, KIMBERLY ANN",
-        "Charge 1": "No charge listed",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_HOWARD_KIMBERLY_ANN.jpg",
-        "Booking_Date": "11/30/2026",
-        "Reel_File": "reels/mugshot_HOWARD_KIMBERLY_ANN.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 13
     }
   ]
 }
