@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-01T16:10:17.767017-06:00",
-  "total_inmates": 11,
+  "total_inmates": 13,
   "posted_count": 1,
   "inmates": [
     {
@@ -15,6 +15,38 @@
       "posted": true,
       "posted_at": "2026-11-30T22:39:04.205745-06:00",
       "id": 1
+    },
+    {
+      "id": 12,
+      "data": {
+        "Full Name": "BANKS, DERRICK",
+        "Charge 1": "2ND-DEGREE ASSAULT WITH A DANGEROUS WEAPON",
+        "Bail": "",
+        "Mugshot_File": "mugshots/mugshot_BANKS_DERRICK.jpg",
+        "Severity": "",
+        "Booking_Date": "12/01/2026",
+        "Description": "The 48-year-old has a permit for the weapon, but allegedly pointed it at a driver.",
+        "Story": "A man has been charged with walking around near downtown Prior Lake armed with a handgun, during which he allegedly pointed it at a woman who was driving with her two children inside the vehicle.\n\nDerrick Banks, 48, of Prior Lake, is charged with three counts of 2nd-degree assault with a dangerous weapon, one of disorderly conduct, and one of obstruction following the incident reported at around 2:20 p.m. on Sunday at Eagle Creek Avenue Southeast and Arcadia Avenue Southeast.\n\nPolice had received a report of a man in the area with a small handgun in his hands, and when they arrived at the scene, the man allegedly “made a gesture at officers and then stated something about shooting him.”\n\nThe officer recognized the man as Banks, who ignored their attempts to speak with him. Eventually they ordered him to get on his knees and put his hands up, with Banks allegedly refusing before grabbing his crotch and telling officers to “suck my d***.”\n\nAfter telling officers to shoot him before walking west with his hands over his head, an officer told him to stop and he allegedly failed to do so. Officers then fired less lethal bullets at hime, striking him in the upper legs. At this point Banks laid on the ground, with a pistol found in his waistband.\n\nBanks had a valid permit to carry the weapon, but a witness told police that she was driving on County Road 21 when she saw Banks walking in the street, and couldn’t pass him as she was blocked in by another car.\n\nWhen she came to a stop, Banks allegedly pulled a gun out and pointed it directly at her. The woman’s two children were also in the car, and they all thought Banks was going to carjack them.\n\nTwo more witnesses reported seeing Banks holding the gun and waving it in the air, with one a driver who said she did a U-turn to escape the area.",
+        "Source_URL": "https://bringmethenews.com/minnesota-news/charges-man-waved-gun-near-downtown-prior-lake-pointed-it-at-driver-with-2-children-in-vehicle"
+      },
+      "posted": false,
+      "posted_at": null
+    },
+    {
+      "id": 13,
+      "data": {
+        "Full Name": "UDENBERG, KEITH",
+        "Charge 1": "POSSESSION OF CHILD SEXUAL ABUSE MATERIAL",
+        "Bail": "",
+        "Mugshot_File": "mugshots/mugshot_UDENBERG_KEITH.jpg",
+        "Severity": "",
+        "Booking_Date": "12/01/2026",
+        "Description": "The 37-year-old was sentenced to a year in jail and five years of probation.",
+        "Story": "A North Shore man has been sentenced to jail and probation for possessing nearly 3,000 images of child sexual abuse material.\n\nKeith Udenberg, 37, of Two Harbors, was sentenced to 78 months in prison after pleading guilty to four counts of possession of child sexual abuse material, but this sentenced has been stayed for five years while he is on probation. He was also sentenced to 12 months in jail.\n\nThe case was prosecuted by the Minnesota Attorney General’s Office at the request of the Lake County Attorney, after investigators finding that Udenberg collected thousands of images of children over the course of 2024, and shared some of them online.\n\nUdenberg admitted during his plea hearing that he collected the images on several devices on multiple dates. His probation will require that he attend treatment, that his internet usage be monitored, and that he is not allowed unsupervised contact with children.\n\n“Keith Udenberg’s crimes are as shocking as they are reprehensible, and today he was held accountable for his appalling actions,” said Attorney General Keith Ellison. “I’m praying for the well-being of the young people who were abused to create these images, and I will continue to do everything I can to hold those who harm children accountable, whether directly or indirectly.”",
+        "Source_URL": "https://bringmethenews.com/minnesota-news/northern-minnesota-man-sentenced-for-possessing-3000-images-of-child-sexual-abuse-material"
+      },
+      "posted": false,
+      "posted_at": null
     },
     {
       "data": {
