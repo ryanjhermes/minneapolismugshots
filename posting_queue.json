@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-02T21:23:08.835024-06:00",
-  "total_inmates": 12,
+  "total_inmates": 13,
   "posted_count": 1,
   "inmates": [
     {
@@ -19,6 +19,22 @@
       },
       "posted": true,
       "posted_at": "2026-12-03T08:59:58.361798-06:00"
+    },
+    {
+      "id": 13,
+      "data": {
+        "Full Name": "LOGAN, CHRISTYAN MATTHEW",
+        "Charge 1": "2ND-DEGREE MURDER",
+        "Bail": "",
+        "Mugshot_File": "mugshots/mugshot_LOGAN_CHRISTYAN_MATTHEW.jpg",
+        "Severity": "",
+        "Booking_Date": "12/03/2026",
+        "Description": "Christyan Matthew Logan punched and stomped on Tray McCollum on the side of a road in September 2025.",
+        "Story": "A man has been sentenced to serve more than 28 years in prison for the brutal, roadside killing of his best friend.\n\nChristyan Matthew Logan, 25, was sentenced in Clearwater County this week for the 2nd-degree murder of Tray McCollum, 26, in Bagley, Minnesota, on Sep. 21, 2025.\n\nThe court heard that Logan repeatedly punched and stomped on McCollum on the side of a road, and later dropped off his friend’s unconscious body in the porch of the home McCollum shared with his girlfriend.\n\nWDAY reports that Logan and McCollum had been best friends since elementary school, and that Logan had told the court he was breaking up a fight between McCollum and McCollum’s brother, and that he’d reacted when McCollum punched him in the head during the altercation.\n\n“Logan’s violent crime that took the life of Tray McCollum was appalling and completely senseless. Today, my thoughts are with Tray’s family and loved ones,” said Attorney General Keith Ellison, whose office prosecuted Logan.\n\n“While we cannot bring Tray back, I hope that Logan’s prison sentence today is an important step in the healing journey. I am grateful to everyone who helped ensure Logan faced justice for his crimes, and I will continue to do everything I can to uphold the rule of law and hold those who harm their fellow Minnesotans accountable.”",
+        "Source_URL": "https://bringmethenews.com/minnesota-news/man-gets-28-years-for-brutal-roadside-killing-of-best-friend-in-northern-minnesota"
+      },
+      "posted": false,
+      "posted_at": null
     },
     {
       "id": 2,
