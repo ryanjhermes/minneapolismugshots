@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-02T21:23:08.835024-06:00",
   "total_inmates": 12,
-  "posted_count": 0,
+  "posted_count": 1,
   "inmates": [
     {
       "id": 1,
@@ -17,8 +17,8 @@
         "Source_URL": "https://bringmethenews.com/minnesota-news/charges-man-waved-gun-near-downtown-prior-lake-pointed-it-at-driver-with-2-children-in-vehicle",
         "Reel_File": "reels/mugshot_BANKS_DERRICK.mp4"
       },
-      "posted": false,
-      "posted_at": null
+      "posted": true,
+      "posted_at": "2026-12-03T08:59:58.361798-06:00"
     },
     {
       "id": 2,
