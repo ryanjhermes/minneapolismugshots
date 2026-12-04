@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-03T23:45:01.567518-06:00",
-  "total_inmates": 13,
+  "total_inmates": 14,
   "posted_count": 1,
   "inmates": [
     {
@@ -18,6 +18,22 @@
       },
       "posted": true,
       "posted_at": "2026-12-03T08:59:58.361798-06:00"
+    },
+    {
+      "id": 14,
+      "data": {
+        "Full Name": "ORRIS, ISAAC",
+        "Charge 1": "2ND-DEGREE MURDER",
+        "Bail": "",
+        "Mugshot_File": "mugshots/mugshot_ORRIS_ISAAC.jpg",
+        "Severity": "",
+        "Booking_Date": "12/04/2026",
+        "Description": "The man claimed he was afraid of what the men were going to do to them.",
+        "Story": "A Luverne man has been charged with the fatal shooting of two men in the southwestern Minnesota city on Wednesday, telling police he acted “out of fear” after the victims showed up at his house after they traded insults online.\n\nIsaac Orris, 27, is charged with two counts of 2nd-degree murder in the deaths of Riley Smith, 30, and John Bickford, 45, both of Luverne.\n\nThe criminal complaint against Orris says he and the two victims had an exchange of words outside Orris’ home on the 300 block of East Lincoln Street just before 1 p.m., with Smith and Bickford then shot in his front yard.\n\nA 911 caller told police they had seen a man come out of the house and shoot the two men with a handgun, with the incident sparking a major police response to the property, which is in close proximity to the Luverne fire station, City Hall, and the courthouse.\n\nA Rock County sheriff’s deputy took Orris into custody, with a 9mm pistol used in the shooting found inside his home. Bickford and Smith were pronounced dead at the scene, with no weapons located on or near either victim.\n\nDuring an interview, Orris allegedly said he shot the men as he feared what they were going to do when they arrived at his house, saying they had been engaged in “ongoing banter on Facebook insulting each other and that it went too far,” according to the complaint.\n\nOrris allegedly said he grabbed the gun when he saw the men had pulled into his driveway, blocking his mother’s vehicle so she couldn’t leave.\n\nPer the complaint: “The defendant stated he came out and showed the males the gun but, one of the males advanced toward him anyway so he shot out of fear.\n\n“He then stated he saw the first victim fall, then he saw the other male advance toward him, so he shot again. That second male fell to the ground also.”\n\nOrris said he went into the house and took the gun apart while calling 911.\n\nVideo from a neighboring business showed that three total shots were fired by Orris.",
+        "Source_URL": "https://bringmethenews.com/minnesota-news/charges-luverne-man-fatally-shot-2-men-who-turned-up-at-his-home-over-facebook-banter"
+      },
+      "posted": false,
+      "posted_at": null
     },
     {
       "id": 2,
