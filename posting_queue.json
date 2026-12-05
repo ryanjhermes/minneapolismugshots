@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-03T23:45:01.567518-06:00",
   "total_inmates": 14,
-  "posted_count": 2,
+  "posted_count": 3,
   "inmates": [
     {
       "id": 1,
@@ -49,8 +49,8 @@
         "Source_URL": "https://bringmethenews.com/minnesota-news/man-gets-28-years-for-brutal-roadside-killing-of-best-friend-in-northern-minnesota",
         "Reel_File": "reels/mugshot_LOGAN_CHRISTYAN_MATTHEW.mp4"
       },
-      "posted": false,
-      "posted_at": null
+      "posted": true,
+      "posted_at": "2026-12-04T20:52:37.588611-06:00"
     },
     {
       "id": 3,
