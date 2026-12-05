@@ -1,26 +1,10 @@
 {
-  "created_at": "2026-12-03T23:45:01.567518-06:00",
-  "total_inmates": 14,
-  "posted_count": 3,
+  "created_at": "2026-12-05T06:46:03.970566-06:00",
+  "total_inmates": 13,
+  "posted_count": 2,
   "inmates": [
     {
       "id": 1,
-      "data": {
-        "Full Name": "BANKS, DERRICK",
-        "Charge 1": "2ND-DEGREE ASSAULT WITH A DANGEROUS WEAPON",
-        "Bail": "",
-        "Mugshot_File": "mugshots/mugshot_BANKS_DERRICK.jpg",
-        "Severity": "",
-        "Booking_Date": "12/01/2026",
-        "Description": "The 48-year-old has a permit for the weapon, but allegedly pointed it at a driver.",
-        "Story": "A man has been charged with walking around near downtown Prior Lake armed with a handgun, during which he allegedly pointed it at a woman who was driving with her two children inside the vehicle.\n\nDerrick Banks, 48, of Prior Lake, is charged with three counts of 2nd-degree assault with a dangerous weapon, one of disorderly conduct, and one of obstruction following the incident reported at around 2:20 p.m. on Sunday at Eagle Creek Avenue Southeast and Arcadia Avenue Southeast.\n\nPolice had received a report of a man in the area with a small handgun in his hands, and when they arrived at the scene, the man allegedly “made a gesture at officers and then stated something about shooting him.”\n\nThe officer recognized the man as Banks, who ignored their attempts to speak with him. Eventually they ordered him to get on his knees and put his hands up, with Banks allegedly refusing before grabbing his crotch and telling officers to “suck my d***.”\n\nAfter telling officers to shoot him before walking west with his hands over his head, an officer told him to stop and he allegedly failed to do so. Officers then fired less lethal bullets at hime, striking him in the upper legs. At this point Banks laid on the ground, with a pistol found in his waistband.\n\nBanks had a valid permit to carry the weapon, but a witness told police that she was driving on County Road 21 when she saw Banks walking in the street, and couldn’t pass him as she was blocked in by another car.\n\nWhen she came to a stop, Banks allegedly pulled a gun out and pointed it directly at her. The woman’s two children were also in the car, and they all thought Banks was going to carjack them.\n\nTwo more witnesses reported seeing Banks holding the gun and waving it in the air, with one a driver who said she did a U-turn to escape the area.",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/charges-man-waved-gun-near-downtown-prior-lake-pointed-it-at-driver-with-2-children-in-vehicle"
-      },
-      "posted": true,
-      "posted_at": "2026-12-03T08:59:58.361798-06:00"
-    },
-    {
-      "id": 14,
       "data": {
         "Full Name": "ORRIS, ISAAC",
         "Charge 1": "2ND-DEGREE MURDER",
@@ -46,8 +30,7 @@
         "Booking_Date": "12/03/2026",
         "Description": "Christyan Matthew Logan punched and stomped on Tray McCollum on the side of a road in September 2025.",
         "Story": "A man has been sentenced to serve more than 28 years in prison for the brutal, roadside killing of his best friend.\n\nChristyan Matthew Logan, 25, was sentenced in Clearwater County this week for the 2nd-degree murder of Tray McCollum, 26, in Bagley, Minnesota, on Sep. 21, 2025.\n\nThe court heard that Logan repeatedly punched and stomped on McCollum on the side of a road, and later dropped off his friend’s unconscious body in the porch of the home McCollum shared with his girlfriend.\n\nWDAY reports that Logan and McCollum had been best friends since elementary school, and that Logan had told the court he was breaking up a fight between McCollum and McCollum’s brother, and that he’d reacted when McCollum punched him in the head during the altercation.\n\n“Logan’s violent crime that took the life of Tray McCollum was appalling and completely senseless. Today, my thoughts are with Tray’s family and loved ones,” said Attorney General Keith Ellison, whose office prosecuted Logan.\n\n“While we cannot bring Tray back, I hope that Logan’s prison sentence today is an important step in the healing journey. I am grateful to everyone who helped ensure Logan faced justice for his crimes, and I will continue to do everything I can to uphold the rule of law and hold those who harm their fellow Minnesotans accountable.”",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/man-gets-28-years-for-brutal-roadside-killing-of-best-friend-in-northern-minnesota",
-        "Reel_File": "reels/mugshot_LOGAN_CHRISTYAN_MATTHEW.mp4"
+        "Source_URL": "https://bringmethenews.com/minnesota-news/man-gets-28-years-for-brutal-roadside-killing-of-best-friend-in-northern-minnesota"
       },
       "posted": true,
       "posted_at": "2026-12-04T20:52:37.588611-06:00"
@@ -71,13 +54,13 @@
     },
     {
       "data": {
-        "Full Name": "WILLIAMS, MARVEL GALVASTON",
-        "Charge 1": "MURDER -1ST DEGREE - PREMEDITATED; MURDER - 2ND DEGREE - WITH INTENT-NOT PREMEDITATED; RETURN",
-        "Bail": "$2,000,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_WILLIAMS_MARVEL_GALVASTON.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_WILLIAMS_MARVEL_GALVASTON.mp4"
+        "Full Name": "CHILDS, AMELIA ANNA",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS; TRAFFIC - UNDERAGE DRINKING AND DRIVING; CRIME DESCRIBED",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_CHILDS_AMELIA_ANNA.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_CHILDS_AMELIA_ANNA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -85,13 +68,13 @@
     },
     {
       "data": {
-        "Full Name": "SHOTLEY, NATHANIEL LOREN",
-        "Charge 1": "OTHER COUNTY/FELONY",
-        "Bail": "$1,000.00 BAIL/BOND W/ CR",
-        "Mugshot_File": "mugshots/mugshot_SHOTLEY_NATHANIEL_LOREN.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_SHOTLEY_NATHANIEL_LOREN.mp4"
+        "Full Name": "TYLER, DERRIAS DARNELL DYLAN",
+        "Charge 1": "WEAPONS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_TYLER_DERRIAS_DARNELL_DYLAN.jpg",
+        "Severity": "",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_TYLER_DERRIAS_DARNELL_DYLAN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -99,13 +82,13 @@
     },
     {
       "data": {
-        "Full Name": "BISHOP-MARTINEZ, WILLIAM FRANC JR",
-        "Charge 1": "BURGLARY-2ND DEGREE-DWELLING; POSSESSION OF BURGLARY OR THEFT TOOLS; MAIL THEFT-INTENTIONALLY REMOVES MAIL FROM DEPOSITORY WITHOUT CLAIM OF RIGHT",
-        "Bail": "$40,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_BISHOP-MARTINEZ_WILLIAM_FRANC_JR.jpg",
+        "Full Name": "JONES, MARCUS ANTHONY",
+        "Charge 1": "OTHER COUNTY/FELONY",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_JONES_MARCUS_ANTHONY.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_BISHOP-MARTINEZ_WILLIAM_FRANC_JR.mp4"
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_JONES_MARCUS_ANTHONY.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -113,13 +96,13 @@
     },
     {
       "data": {
-        "Full Name": "LITTLETHUNDER, VICTORIA BLANCHE",
-        "Charge 1": "DRUGS - 1ST DEGREE; FELON IN POSSESSION OF A FIREARM",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_LITTLETHUNDER_VICTORIA_BLANCHE.jpg",
-        "Severity": "",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_LITTLETHUNDER_VICTORIA_BLANCHE.mp4"
+        "Full Name": "HOOLIHAN, MICHAEL DANIEL",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_HOOLIHAN_MICHAEL_DANIEL.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_HOOLIHAN_MICHAEL_DANIEL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -127,13 +110,13 @@
     },
     {
       "data": {
-        "Full Name": "RENVILLE, JARELL XAVION",
-        "Charge 1": "WEAPONS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_RENVILLE_JARELL_XAVION.jpg",
-        "Severity": "",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_RENVILLE_JARELL_XAVION.mp4"
+        "Full Name": "ANDERSON, ELIZABETH MARIE",
+        "Charge 1": "TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; 1 AGGRAVATING FACTOR; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_ANDERSON_ELIZABETH_MARIE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_ANDERSON_ELIZABETH_MARIE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -141,13 +124,13 @@
     },
     {
       "data": {
-        "Full Name": "GABOW, IBRAHIM ALI",
-        "Charge 1": "AGGRAVATED ROBBERY-1ST DEGREE; SIMPLE ROBBERY",
-        "Bail": "$50,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_GABOW_IBRAHIM_ALI.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_GABOW_IBRAHIM_ALI.mp4"
+        "Full Name": "HARMON, LINDA MARIE",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_HARMON_LINDA_MARIE.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_HARMON_LINDA_MARIE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -155,13 +138,13 @@
     },
     {
       "data": {
-        "Full Name": "ROBINSON, DARNELL JAMES",
-        "Charge 1": "OTHER COUNTY/FELONY",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_ROBINSON_DARNELL_JAMES.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_ROBINSON_DARNELL_JAMES.mp4"
+        "Full Name": "KILIAN, MITCHELL JOSEPH",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_KILIAN_MITCHELL_JOSEPH.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_KILIAN_MITCHELL_JOSEPH.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -169,13 +152,13 @@
     },
     {
       "data": {
-        "Full Name": "GRAHAM, JADIN",
-        "Charge 1": "OTHER COUNTY/FELONY; OTHER STATE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_GRAHAM_JADIN.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_GRAHAM_JADIN.mp4"
+        "Full Name": "JACKSON, GAYLEN MAURICE",
+        "Charge 1": "TRAFFIC - DWI - SECOND-DEGREE DRIVING WHILE IMPAIRED; 2 OR MORE AGGRAVATING FACTORS",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_JACKSON_GAYLEN_MAURICE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_JACKSON_GAYLEN_MAURICE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -183,13 +166,13 @@
     },
     {
       "data": {
-        "Full Name": "LEWIS-FERGUSON, KEVON DEONTE",
-        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_LEWIS-FERGUSON_KEVON_DEONTE.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_LEWIS-FERGUSON_KEVON_DEONTE.mp4"
+        "Full Name": "RICHARDSON, BILLIE RAY",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_RICHARDSON_BILLIE_RAY.jpg",
+        "Severity": "",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_RICHARDSON_BILLIE_RAY.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -197,13 +180,12 @@
     },
     {
       "data": {
-        "Full Name": "GEROW, JESSE SCOTT",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF CONTROLLED SUBSTANCE; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF INTOXICATING SUBSTANCE - IMPAIRED; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - UNDER INFLUENCE; CANNABIS/HEMP PRODUCT, ARTIFICIAL CBD/THC",
-        "Bail": "$12,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_GEROW_JESSE_SCOTT.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/03/2026",
-        "Reel_File": "reels/mugshot_GEROW_JESSE_SCOTT.mp4"
+        "Full Name": "MARSH, ELLIOT JONATHAN",
+        "Charge 1": "No charge listed",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_MARSH_ELLIOT_JONATHAN.jpg",
+        "Booking_Date": "12/05/2026",
+        "Reel_File": "reels/mugshot_MARSH_ELLIOT_JONATHAN.mp4"
       },
       "posted": false,
       "posted_at": null,
