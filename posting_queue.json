@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-06T06:47:37.284281-06:00",
   "total_inmates": 12,
-  "posted_count": 2,
+  "posted_count": 3,
   "inmates": [
     {
       "id": 1,
@@ -45,8 +45,8 @@
         "Booking_Date": "12/06/2026",
         "Reel_File": "reels/mugshot_MERRICK_LUKE_JOHN.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-06T14:22:45.859123-06:00",
       "id": 3
     },
     {
