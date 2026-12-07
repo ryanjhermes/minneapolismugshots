@@ -1,40 +1,8 @@
 {
-  "created_at": "2026-12-06T06:47:37.284281-06:00",
-  "total_inmates": 12,
-  "posted_count": 5,
+  "created_at": "2026-12-07T08:22:19.730531-06:00",
+  "total_inmates": 13,
+  "posted_count": 3,
   "inmates": [
-    {
-      "id": 1,
-      "data": {
-        "Full Name": "MANGIONE, LUIGI",
-        "Charge 1": "No charge listed",
-        "Bail": "",
-        "Mugshot_File": "mugshots/mugshot_MANGIONE_LUIGI.jpg",
-        "Severity": "",
-        "Booking_Date": "12/05/2026",
-        "Description": "Brian Thompson's killer will be sentenced on Dec. 18.",
-        "Story": "Luigi Mangione has apologized to the family of UnitedHealthcare CEO Brian Thompson, whom he fatally shot in the streets of New York City.\n\nThompson, a 50-year-old father-of-two from the Twin Cities, was shot by Mangione ahead of a UnitedHealth Group investor conference on Dec. 4, 2024, sparking a massive manhunt for the 26-year-old assailant.\n\nMajor companies across the country stepped up security measures in the wake of Thompson’s killing, but it also saw Mangione hailed as a celebrity in some quarters amid wider anger at the wealth of the private healthcare industry at a time many Americans are struggling to access healthcare or meet premium payments.\n\nBut in a letter submitted to the court this week ahead of his sentencing on Dec. 18, Mangione says he is “not a hero” and has apologized to Thompson’s family for the pain he has caused them.\n\nThe letter is part of a wider submission by his sentencing team seeking a sentence of 25 years in prison for Thompson’s killing.\n\n“Writing this letter has been difficult because it is impossible to summarize my life and feelings in a public letter to a court,” Mangione writes.\n\n“There are three things, however, that I say with certainty: First, I am sorry for the terrible thing that I have done to the Thompson family. I realize that Mr. Thompson was someone who was loved, who was admired and who meant a great deal to many people. In preparing for sentencing, I read the victim impact statements in the PSR.\n\n“I have thought about these statements every day since. I am truly sorry that I have stolen Mr. Thompson from his family, and I hope that my plea and sentence will give them some measure of peace and healing.\n\n“Second, I am sorry for the anguish I have caused my own family. You have always done your best for me, and you did not deserve what I have put you through.\n\n“Third, I am certainly not a hero, and any admiration people have directed towards me is both unwarranted and misplaced. I take full responsibility for my actions and accept whatever sentence this Court deems appropriate.”\n\nUnitedHealthcare\n\nThe submission from Mangione’s legal team says that he began suffering debilitating back pain after an injury in January 2022, which in turn led to severe depression and “deteriorating mental health,” which included contemplating suicide.\n\n“None of this is meant to excuse or justify Mr. Mangione’s conduct, as no amount of physical or mental suffering is a justification for taking another’s life. But Mr. Mangione does not have a lifelong pattern of violence, cruelty or disregard for others, and therefore does not deserve the maximum punishment of life in prison,” his lawyers argue.\n\nProsecutors are seeking a life sentence for Mangione when he is sentenced later this month.",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo-ahead-of-sentencing"
-      },
-      "posted": true,
-      "posted_at": "2026-12-05T14:21:10.127802-06:00"
-    },
-    {
-      "id": 2,
-      "data": {
-        "Full Name": "UDENBERG, KEITH",
-        "Charge 1": "POSSESSION OF CHILD SEXUAL ABUSE MATERIAL",
-        "Bail": "",
-        "Mugshot_File": "mugshots/mugshot_UDENBERG_KEITH.jpg",
-        "Severity": "",
-        "Booking_Date": "12/01/2026",
-        "Description": "The 37-year-old was sentenced to a year in jail and five years of probation.",
-        "Story": "A North Shore man has been sentenced to jail and probation for possessing nearly 3,000 images of child sexual abuse material.\n\nKeith Udenberg, 37, of Two Harbors, was sentenced to 78 months in prison after pleading guilty to four counts of possession of child sexual abuse material, but this sentenced has been stayed for five years while he is on probation. He was also sentenced to 12 months in jail.\n\nThe case was prosecuted by the Minnesota Attorney General’s Office at the request of the Lake County Attorney, after investigators finding that Udenberg collected thousands of images of children over the course of 2024, and shared some of them online.\n\nUdenberg admitted during his plea hearing that he collected the images on several devices on multiple dates. His probation will require that he attend treatment, that his internet usage be monitored, and that he is not allowed unsupervised contact with children.\n\n“Keith Udenberg’s crimes are as shocking as they are reprehensible, and today he was held accountable for his appalling actions,” said Attorney General Keith Ellison. “I’m praying for the well-being of the young people who were abused to create these images, and I will continue to do everything I can to hold those who harm children accountable, whether directly or indirectly.”",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/northern-minnesota-man-sentenced-for-possessing-3000-images-of-child-sexual-abuse-material"
-      },
-      "posted": true,
-      "posted_at": "2026-12-05T20:17:27.823975-06:00"
-    },
     {
       "data": {
         "Full Name": "MERRICK, LUKE JOHN",
@@ -42,12 +10,11 @@
         "Bail": "$0.00 NO BAIL REQUIRED",
         "Mugshot_File": "mugshots/mugshot_MERRICK_LUKE_JOHN.jpg",
         "Severity": "",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_MERRICK_LUKE_JOHN.mp4"
+        "Booking_Date": "12/06/2026"
       },
       "posted": true,
       "posted_at": "2026-12-06T14:22:45.859123-06:00",
-      "id": 3
+      "id": 1
     },
     {
       "data": {
@@ -56,12 +23,11 @@
         "Bail": "$3,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_KINGSLEY_AUSTIN_MICHAEL.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_KINGSLEY_AUSTIN_MICHAEL.mp4"
+        "Booking_Date": "12/06/2026"
       },
       "posted": true,
       "posted_at": "2026-12-06T20:27:55.848184-06:00",
-      "id": 4
+      "id": 2
     },
     {
       "data": {
@@ -70,22 +36,49 @@
         "Bail": "$10,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_DICKENS_PRECIOUS_LOVE_TWIN.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_DICKENS_PRECIOUS_LOVE_TWIN.mp4"
+        "Booking_Date": "12/06/2026"
       },
       "posted": true,
       "posted_at": "2026-12-07T07:07:22.456771-06:00",
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "JORGENSON-BISHOP, BROOKE MARIE",
+        "Charge 1": "OTHER COUNTY/FELONY",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_JORGENSON-BISHOP_BROOKE_MARIE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_JORGENSON-BISHOP_BROOKE_MARIE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "Full Name": "OLSON, TESSA MARIE",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$300.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_OLSON_TESSA_MARIE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_OLSON_TESSA_MARIE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 5
     },
     {
       "data": {
-        "Full Name": "SAKA, MOTUNRAYO ABIBATOU",
-        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; TRANSIT CRIME - URINATE OR DEFECATE; TRANSIT-OBSTRUCT/INTERFERE W/OPER OF VEHICLE",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_SAKA_MOTUNRAYO_ABIBATOU.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_SAKA_MOTUNRAYO_ABIBATOU.mp4"
+        "Full Name": "RIOS-BALBUENA, URIEL",
+        "Charge 1": "DRUGS - 5TH DEG",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_RIOS-BALBUENA_URIEL.jpg",
+        "Severity": "",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_RIOS-BALBUENA_URIEL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -93,13 +86,13 @@
     },
     {
       "data": {
-        "Full Name": "DUDLEY, LEMON",
-        "Charge 1": "VIOLATION OF A PROTECTION ORDER",
+        "Full Name": "EIKMEIER, CATLYN LAURA",
+        "Charge 1": "OTHER COUNTY/FELONY; PREDATORY OFFENDERS - REGISTRATION REQUIRED",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_DUDLEY_LEMON.jpg",
-        "Severity": "",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_DUDLEY_LEMON.mp4"
+        "Mugshot_File": "mugshots/mugshot_EIKMEIER_CATLYN_LAURA.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_EIKMEIER_CATLYN_LAURA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -107,13 +100,13 @@
     },
     {
       "data": {
-        "Full Name": "DAVIS, STEVEN DEWAYNE",
-        "Charge 1": "OTHER COUNTY/FELONY; RECEIVING/CONCEALING STOLEN PROPERTY; DAMAGE TO PROPERTY-4TH DEG-INTENTIONAL DAMAGE-OTHER CIRCUMSTANCES",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_DAVIS_STEVEN_DEWAYNE.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_DAVIS_STEVEN_DEWAYNE.mp4"
+        "Full Name": "VALENTINE, MICHAEL DION",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$200.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_VALENTINE_MICHAEL_DION.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_VALENTINE_MICHAEL_DION.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -121,13 +114,13 @@
     },
     {
       "data": {
-        "Full Name": "FLANAGAN, JAMES THEODORE",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF CONTROLLED SUBSTANCE; DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_FLANAGAN_JAMES_THEODORE.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_FLANAGAN_JAMES_THEODORE.mp4"
+        "Full Name": "MCDAVID, STEVEN LAMONT JR",
+        "Charge 1": "PROHIB F/POSS PISTOL-POSSESS/USE TEAR GAS/STUN GUN",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_MCDAVID_STEVEN_LAMONT_JR.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_MCDAVID_STEVEN_LAMONT_JR.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -135,13 +128,13 @@
     },
     {
       "data": {
-        "Full Name": "LOGAN, BRIANA TYTIANNA",
-        "Charge 1": "OTHER COUNTY/GM & MISD",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_LOGAN_BRIANA_TYTIANNA.jpg",
+        "Full Name": "HINCK, JOSHUA MICHEAL LEE",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_HINCK_JOSHUA_MICHEAL_LEE.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_LOGAN_BRIANA_TYTIANNA.mp4"
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_HINCK_JOSHUA_MICHEAL_LEE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -149,13 +142,13 @@
     },
     {
       "data": {
-        "Full Name": "NELSON, TERRYENCE DAVOLL 3RD",
-        "Charge 1": "WEAPONS-CARRY WEAPONS WITHOUT PERMIT",
+        "Full Name": "KLEVEN, PAUL GORDON",
+        "Charge 1": "DRUGS - 5TH DEG",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_NELSON_TERRYENCE_DAVOLL_3RD.jpg",
+        "Mugshot_File": "mugshots/mugshot_KLEVEN_PAUL_GORDON.jpg",
         "Severity": "",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_NELSON_TERRYENCE_DAVOLL_3RD.mp4"
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_KLEVEN_PAUL_GORDON.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -163,17 +156,31 @@
     },
     {
       "data": {
-        "Full Name": "HERSI, ABDIRAHMAN ABDIRIZAK",
-        "Charge 1": "RECEIVING STOLEN PROPERTY; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Full Name": "GREEN, WILLIAM CHASE",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
         "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_HERSI_ABDIRAHMAN_ABDIRIZAK.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/06/2026",
-        "Reel_File": "reels/mugshot_HERSI_ABDIRAHMAN_ABDIRIZAK.mp4"
+        "Mugshot_File": "mugshots/mugshot_GREEN_WILLIAM_CHASE.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_GREEN_WILLIAM_CHASE.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 12
+    },
+    {
+      "data": {
+        "Full Name": "JOHNSON, BENJAMIN THOMAS",
+        "Charge 1": "THREATS OF VIOLENCE",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_JOHNSON_BENJAMIN_THOMAS.jpg",
+        "Severity": "",
+        "Booking_Date": "12/07/2026",
+        "Reel_File": "reels/mugshot_JOHNSON_BENJAMIN_THOMAS.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 13
     }
   ]
 }
