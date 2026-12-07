@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-06T06:47:37.284281-06:00",
   "total_inmates": 12,
-  "posted_count": 3,
+  "posted_count": 4,
   "inmates": [
     {
       "id": 1,
@@ -59,8 +59,8 @@
         "Booking_Date": "12/06/2026",
         "Reel_File": "reels/mugshot_KINGSLEY_AUSTIN_MICHAEL.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-06T20:27:55.848184-06:00",
       "id": 4
     },
     {
