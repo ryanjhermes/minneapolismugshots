@@ -1,47 +1,8 @@
 {
-  "created_at": "2026-12-07T08:22:19.730531-06:00",
-  "total_inmates": 13,
-  "posted_count": 5,
+  "created_at": "2026-12-08T09:33:46.383792-06:00",
+  "total_inmates": 12,
+  "posted_count": 2,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "MERRICK, LUKE JOHN",
-        "Charge 1": "DRIVING AFTER CANCELLATION IPS",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_MERRICK_LUKE_JOHN.jpg",
-        "Severity": "",
-        "Booking_Date": "12/06/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-06T14:22:45.859123-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "KINGSLEY, AUSTIN MICHAEL",
-        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_KINGSLEY_AUSTIN_MICHAEL.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/06/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-06T20:27:55.848184-06:00",
-      "id": 2
-    },
-    {
-      "data": {
-        "Full Name": "DICKENS, PRECIOUS LOVE TWIN",
-        "Charge 1": "OTHER COUNTY/FELONY",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_DICKENS_PRECIOUS_LOVE_TWIN.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/06/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-07T07:07:22.456771-06:00",
-      "id": 3
-    },
     {
       "data": {
         "Full Name": "JORGENSON-BISHOP, BROOKE MARIE",
@@ -49,12 +10,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_JORGENSON-BISHOP_BROOKE_MARIE.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_JORGENSON-BISHOP_BROOKE_MARIE.mp4"
+        "Booking_Date": "12/07/2026"
       },
       "posted": true,
       "posted_at": "2026-12-07T20:57:39.369086-06:00",
-      "id": 4
+      "id": 1
     },
     {
       "data": {
@@ -63,22 +23,63 @@
         "Bail": "$300.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_OLSON_TESSA_MARIE.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_OLSON_TESSA_MARIE.mp4"
+        "Booking_Date": "12/07/2026"
       },
       "posted": true,
       "posted_at": "2026-12-08T08:13:49.718280-06:00",
+      "id": 2
+    },
+    {
+      "data": {
+        "Full Name": "RICHMOND, CHRISTOPHER MONTEZ",
+        "Charge 1": "DEPARTMENT OF CORRECTIONS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_RICHMOND_CHRISTOPHER_MONTEZ.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_RICHMOND_CHRISTOPHER_MONTEZ.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "DEWEY, MCKENZIE NOEL",
+        "Charge 1": "DOMESTIC ASSAULT; DOMESTIC ABUSE NO CONTACT ORDERS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_DEWEY_MCKENZIE_NOEL.jpg",
+        "Severity": "",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_DEWEY_MCKENZIE_NOEL.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "Full Name": "OSBORNE, SAMUEL JESUP",
+        "Charge 1": "MAIL THEFT-KNOWINGLY OBTAINED ILLEGALLY; RECEIVES, POSSESSES, TRANSFERS, BUYS, CONCEALS; OTHER COUNTY/GM & MISD; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$5,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_OSBORNE_SAMUEL_JESUP.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_OSBORNE_SAMUEL_JESUP.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 5
     },
     {
       "data": {
-        "Full Name": "RIOS-BALBUENA, URIEL",
-        "Charge 1": "DRUGS - 5TH DEG",
+        "Full Name": "BLACKCLOUD, LEVERETT JAY",
+        "Charge 1": "DEPARTMENT OF CORRECTIONS",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_RIOS-BALBUENA_URIEL.jpg",
-        "Severity": "",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_RIOS-BALBUENA_URIEL.mp4"
+        "Mugshot_File": "mugshots/mugshot_BLACKCLOUD_LEVERETT_JAY.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_BLACKCLOUD_LEVERETT_JAY.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -86,13 +87,13 @@
     },
     {
       "data": {
-        "Full Name": "EIKMEIER, CATLYN LAURA",
-        "Charge 1": "OTHER COUNTY/FELONY; PREDATORY OFFENDERS - REGISTRATION REQUIRED",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_EIKMEIER_CATLYN_LAURA.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_EIKMEIER_CATLYN_LAURA.mp4"
+        "Full Name": "GALVAN OSORIO, BRIAN",
+        "Charge 1": "CARRY BB GUN/RIFLE/SHOTGUN/ASLT WPN-PUBLIC PLACE; RECEIVING/CONCEALING STOLEN PROPERTY; BURGLARY - 4TH DEGREE - ENTERS BUILDING OPEN TO PUBLIC; WITH INTENT TO STEAL; DIRECTLY OR ACCOMPLICE",
+        "Bail": "$6,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_GALVAN_OSORIO_BRIAN.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_GALVAN_OSORIO_BRIAN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -100,13 +101,13 @@
     },
     {
       "data": {
-        "Full Name": "VALENTINE, MICHAEL DION",
-        "Charge 1": "OTHER COUNTY/GM & MISD",
-        "Bail": "$200.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_VALENTINE_MICHAEL_DION.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_VALENTINE_MICHAEL_DION.mp4"
+        "Full Name": "HARRELL, RAVONA KESHAWNA",
+        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; OTHER COUNTY/GM & MISD; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
+        "Bail": "$500.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_HARRELL_RAVONA_KESHAWNA.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_HARRELL_RAVONA_KESHAWNA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -114,13 +115,13 @@
     },
     {
       "data": {
-        "Full Name": "MCDAVID, STEVEN LAMONT JR",
-        "Charge 1": "PROHIB F/POSS PISTOL-POSSESS/USE TEAR GAS/STUN GUN",
+        "Full Name": "ROCK, ANTHONY CHARLES",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_MCDAVID_STEVEN_LAMONT_JR.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_MCDAVID_STEVEN_LAMONT_JR.mp4"
+        "Mugshot_File": "mugshots/mugshot_ROCK_ANTHONY_CHARLES.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_ROCK_ANTHONY_CHARLES.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -128,13 +129,13 @@
     },
     {
       "data": {
-        "Full Name": "HINCK, JOSHUA MICHEAL LEE",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
-        "Bail": "$12,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_HINCK_JOSHUA_MICHEAL_LEE.jpg",
+        "Full Name": "DAILEY, DEON RENARD",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_DAILEY_DEON_RENARD.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_HINCK_JOSHUA_MICHEAL_LEE.mp4"
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_DAILEY_DEON_RENARD.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -142,13 +143,13 @@
     },
     {
       "data": {
-        "Full Name": "KLEVEN, PAUL GORDON",
-        "Charge 1": "DRUGS - 5TH DEG",
+        "Full Name": "GIDDENS, AMBER NICHOLE",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_KLEVEN_PAUL_GORDON.jpg",
-        "Severity": "",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_KLEVEN_PAUL_GORDON.mp4"
+        "Mugshot_File": "mugshots/mugshot_GIDDENS_AMBER_NICHOLE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_GIDDENS_AMBER_NICHOLE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -156,31 +157,17 @@
     },
     {
       "data": {
-        "Full Name": "GREEN, WILLIAM CHASE",
-        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_GREEN_WILLIAM_CHASE.jpg",
+        "Full Name": "BANGOURA, FARA",
+        "Charge 1": "TRAFFIC REGULATION-UNINSURED VEHICLE-OWNER VIOLATION",
+        "Bail": "$500.00 CASH BAIL W/O CR",
+        "Mugshot_File": "mugshots/mugshot_BANGOURA_FARA.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_GREEN_WILLIAM_CHASE.mp4"
+        "Booking_Date": "12/08/2026",
+        "Reel_File": "reels/mugshot_BANGOURA_FARA.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 12
-    },
-    {
-      "data": {
-        "Full Name": "JOHNSON, BENJAMIN THOMAS",
-        "Charge 1": "THREATS OF VIOLENCE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_JOHNSON_BENJAMIN_THOMAS.jpg",
-        "Severity": "",
-        "Booking_Date": "12/07/2026",
-        "Reel_File": "reels/mugshot_JOHNSON_BENJAMIN_THOMAS.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 13
     }
   ]
 }
