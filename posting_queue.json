@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-08T09:33:46.383792-06:00",
   "total_inmates": 12,
-  "posted_count": 3,
+  "posted_count": 4,
   "inmates": [
     {
       "data": {
@@ -53,8 +53,8 @@
         "Booking_Date": "12/08/2026",
         "Reel_File": "reels/mugshot_DEWEY_MCKENZIE_NOEL.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-09T08:41:57.481793-06:00",
       "id": 4
     },
     {
