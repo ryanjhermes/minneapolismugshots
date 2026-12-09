@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-08T09:33:46.383792-06:00",
   "total_inmates": 12,
-  "posted_count": 2,
+  "posted_count": 3,
   "inmates": [
     {
       "data": {
@@ -39,8 +39,8 @@
         "Booking_Date": "12/08/2026",
         "Reel_File": "reels/mugshot_RICHMOND_CHRISTOPHER_MONTEZ.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-08T19:16:11.960627-06:00",
       "id": 3
     },
     {
