@@ -1,34 +1,8 @@
 {
-  "created_at": "2026-12-09T11:35:46.771124-06:00",
-  "total_inmates": 12,
-  "posted_count": 3,
+  "created_at": "2026-12-10T13:08:47.591424-06:00",
+  "total_inmates": 11,
+  "posted_count": 1,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "RICHMOND, CHRISTOPHER MONTEZ",
-        "Charge 1": "DEPARTMENT OF CORRECTIONS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_RICHMOND_CHRISTOPHER_MONTEZ.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/08/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-08T19:16:11.960627-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "DEWEY, MCKENZIE NOEL",
-        "Charge 1": "DOMESTIC ASSAULT; DOMESTIC ABUSE NO CONTACT ORDERS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_DEWEY_MCKENZIE_NOEL.jpg",
-        "Severity": "",
-        "Booking_Date": "12/08/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-09T08:41:57.481793-06:00",
-      "id": 2
-    },
     {
       "data": {
         "Full Name": "MITCHELL, ADAM COLBY",
@@ -36,22 +10,49 @@
         "Bail": "$40,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_MITCHELL_ADAM_COLBY.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_MITCHELL_ADAM_COLBY.mp4"
+        "Booking_Date": "12/09/2026"
       },
       "posted": true,
       "posted_at": "2026-12-09T23:40:03.805689-06:00",
+      "id": 1
+    },
+    {
+      "data": {
+        "Full Name": "RODRIGUEZ, KEVIN GUADALUPE JR",
+        "Charge 1": "OTHER COUNTY/FELONY",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_RODRIGUEZ_KEVIN_GUADALUPE_JR.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_RODRIGUEZ_KEVIN_GUADALUPE_JR.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 2
+    },
+    {
+      "data": {
+        "Full Name": "JOHNSON, LAVON TYRUS",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_JOHNSON_LAVON_TYRUS.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_JOHNSON_LAVON_TYRUS.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 3
     },
     {
       "data": {
-        "Full Name": "POLER, IONA LUCILLE",
-        "Charge 1": "BURGLARY-2ND DEGREE-DWELLING; DAMAGE TO PROPERTY - 3RD DEGREE - REDUCE VALUE $501-$1000; GIVE PEACE OFFICER FALSE NAME/BIRTHDATE/ID CARD",
-        "Bail": "$5,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_POLER_IONA_LUCILLE.jpg",
+        "Full Name": "JOHNSON, JAMELLE ISAIAH",
+        "Charge 1": "DRUGS - 5TH DEG; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; THEFT-TAKE/DRIVE MOTOR VEHICLE-NO OWNER CONSENT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_JOHNSON_JAMELLE_ISAIAH.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_POLER_IONA_LUCILLE.mp4"
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_JOHNSON_JAMELLE_ISAIAH.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -59,13 +60,13 @@
     },
     {
       "data": {
-        "Full Name": "JOHNSON, SHYNTORIA KNYSHA",
-        "Charge 1": "FLEEING A POLICE OFFICER IN MV; RECEIVING/CONCEALING STOLEN PROPERTY",
+        "Full Name": "BURTS, GERALD DEAN JR",
+        "Charge 1": "CRIMES AGAINST TRANSIT PROVIDER",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_JOHNSON_SHYNTORIA_KNYSHA.jpg",
+        "Mugshot_File": "mugshots/mugshot_BURTS_GERALD_DEAN_JR.jpg",
         "Severity": "",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_JOHNSON_SHYNTORIA_KNYSHA.mp4"
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_BURTS_GERALD_DEAN_JR.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -73,13 +74,13 @@
     },
     {
       "data": {
-        "Full Name": "VELETAGAN CHICAY, EDISON FERNADO",
-        "Charge 1": "CRIMINAL SEXUAL CONDUCT - 1ST DEGREE - PENETRATION - FEAR GREAT BODILY HARM",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_VELETAGAN_CHICAY_EDISON_FERNADO.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_VELETAGAN_CHICAY_EDISON_FERNADO.mp4"
+        "Full Name": "QUINN, SEAN KALVIN",
+        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED; TRAFFIC REGULATION - OWNER WHO IS NOT DRIVER MUST LATER PRODUCE PROOF OF INSURANCE IF REQUIRED",
+        "Bail": "$4,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_QUINN_SEAN_KALVIN.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_QUINN_SEAN_KALVIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -87,13 +88,13 @@
     },
     {
       "data": {
-        "Full Name": "JOHNSON, JOSEPH SAAH",
-        "Charge 1": "TRESPASS-PREMISES OF ANOTHER-REFUSE TO DEPART",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_JOHNSON_JOSEPH_SAAH.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_JOHNSON_JOSEPH_SAAH.mp4"
+        "Full Name": "SHERIFF, BOIMAH G",
+        "Charge 1": "CRIMINAL SEXUAL CONDUCT - 5TH DEGREE - PENETRATION - NONCONSENSUAL",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_SHERIFF_BOIMAH_G.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_SHERIFF_BOIMAH_G.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -101,13 +102,13 @@
     },
     {
       "data": {
-        "Full Name": "CHAIREZ, JEROME OTON",
-        "Charge 1": "BURGLARY; POSSESSION OF BURGLARY OR THEFT TOOLS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_CHAIREZ_JEROME_OTON.jpg",
-        "Severity": "",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_CHAIREZ_JEROME_OTON.mp4"
+        "Full Name": "SANTANA-ORNELIAS, OSCAR JESUS",
+        "Charge 1": "DRUGS - 3RD DEGREE - SALE - NARCOTIC; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; RECEIVING/CONCEALING STOLEN PROPERTY",
+        "Bail": "$25,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_SANTANA-ORNELIAS_OSCAR_JESUS.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_SANTANA-ORNELIAS_OSCAR_JESUS.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -115,13 +116,13 @@
     },
     {
       "data": {
-        "Full Name": "FAIRBANKS, TALA MARIE",
-        "Charge 1": "HARASSMENT; RESTRAINING ORDER-VIOLATE W/IN 10 YRS OF PREV DOMESTIC VIOLENCE CONVICTION/ADJUDICATION; TRESPASS-PREMISES OF ANOTHER-REFUSE TO DEPART",
-        "Bail": "$6,000.00 BAIL/BOND W/ CR",
-        "Mugshot_File": "mugshots/mugshot_FAIRBANKS_TALA_MARIE.jpg",
+        "Full Name": "HARRIS, TYRELL SMITH",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$500.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_HARRIS_TYRELL_SMITH.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_FAIRBANKS_TALA_MARIE.mp4"
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_HARRIS_TYRELL_SMITH.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -129,13 +130,13 @@
     },
     {
       "data": {
-        "Full Name": "COTTIER, DANIEL JAMES",
-        "Charge 1": "ASSAULT-5TH DEGREE-MISDEMEANOR; TRANSIT CRIME - CONSUME AN ALCOHOLIC BEVERAGE; TRANSIT CRIME - SMOKE AS DEFINED IN SECTION 144.413, SUBDIVISION 4",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_COTTIER_DANIEL_JAMES.jpg",
+        "Full Name": "AVANT, FRANCHON DANGELO",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_AVANT_FRANCHON_DANGELO.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_COTTIER_DANIEL_JAMES.mp4"
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_AVANT_FRANCHON_DANGELO.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -143,31 +144,17 @@
     },
     {
       "data": {
-        "Full Name": "SENNEKA, SEAN MONTAIGNE",
-        "Charge 1": "RESTRICTED DL VIOLATION",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_SENNEKA_SEAN_MONTAIGNE.jpg",
-        "Severity": "",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_SENNEKA_SEAN_MONTAIGNE.mp4"
+        "Full Name": "MEDINA LOPEZ, OSCAR SAMIR",
+        "Charge 1": "ARSON-3RD DEG-PROPERTY VALUE $301 TO $999-INTENDED; DAMAGE TO PROPERTY - 1ST DEGREE - VALUE REDUCED OVER $1000; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$15,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_MEDINA_LOPEZ_OSCAR_SAMIR.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/10/2026",
+        "Reel_File": "reels/mugshot_MEDINA_LOPEZ_OSCAR_SAMIR.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 11
-    },
-    {
-      "data": {
-        "Full Name": "WILL, MELISSA MARIE",
-        "Charge 1": "IDENTITY THEFT-TRANSFERS/POSSESSES/USES IDENTITY OF OTHER PERSON; FRAUD IN OBTAINING CREDIT-NOTHING OBTAINED NO MONEY OR PROPERTY; OTHER COUNTY/GM & MISD",
-        "Bail": "$1,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_WILL_MELISSA_MARIE.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/09/2026",
-        "Reel_File": "reels/mugshot_WILL_MELISSA_MARIE.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 12
     }
   ]
 }
