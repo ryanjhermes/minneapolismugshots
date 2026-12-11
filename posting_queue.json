@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-11T14:21:20.693865-06:00",
-  "total_inmates": 11,
+  "total_inmates": 12,
   "posted_count": 1,
   "inmates": [
     {
@@ -15,6 +15,22 @@
       "posted": true,
       "posted_at": "2026-12-10T23:47:23.197292-06:00",
       "id": 1
+    },
+    {
+      "id": 12,
+      "data": {
+        "Full Name": "FAUST, ABIGAIL",
+        "Charge 1": "SEXUAL MISCONDUCT",
+        "Bail": "",
+        "Mugshot_File": "mugshots/mugshot_FAUST_ABIGAIL.jpg",
+        "Severity": "",
+        "Booking_Date": "12/11/2026",
+        "Description": "The 26-year-old is awaiting sentencing in her Wisconsin case.",
+        "Story": "A former Hudson teacher who is awaiting sentencing in Wisconsin for child sex crimes has been sentenced to jail and probation for sexually assaulting a 15-year-old boy she was nannying for in Minnesota.\n\nAbigail Faust, 26, was sentenced to a year in Washington County Jail and 10 years of probation this week, with a three-year prison sentence stayed for 10 years.\n\nThe Washington County Jail sentence will be canceled however when she is taken into custody in Wisconsin, where she recently pleaded guilty to child enticement and second-degree child sexual assault in cases involving two other 15-year-old boys — one a boy she was nannying, and the other his friend.\n\nThis, in turn, followed incidents at the school where Faust and another teacher, Madison Bergmann, worked. Both were accused of inappropriate relationships with fifth-grade students. Bergmann has since been sentenced to six years in prison.\n\nIn the Minnesota case, Faust regularly sexually assaulted the 15-year-old boy as she worked as a nanny for his family in May Township, Washington County.\n\nThe crimes were first reported by the boy in August 2025, who said the relationship began in December 2024. It started with provocative messages over social media before escalating to sexual assault.\n\nThe incidents continued throughout the first half of 2025, when Faust would join the family at their cabin and also for a family vacation in the Bahamas. Two witnesses expressed concern about their closeness, and then saw a news story revealing Faust had been charged with sexual misconduct involving a student in Wisconsin.\n\nA short time later, a parent of the victim’s friend told the witnesses that Faust was in a sexual relationship with the 15-year-old. The criminal complaint against her said that she continued to contact the boy even after she was charged in Wisconsin, professing her love for him.",
+        "Source_URL": "https://bringmethenews.com/minnesota-news/ex-teacher-guilty-of-child-sex-crimes-in-wisconsin-is-sentenced-for-sexual-abuse-of-teen-she-nannied-in-minnesota"
+      },
+      "posted": false,
+      "posted_at": null
     },
     {
       "data": {
