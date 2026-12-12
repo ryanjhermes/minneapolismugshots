@@ -1,23 +1,10 @@
 {
-  "created_at": "2026-12-11T14:21:20.693865-06:00",
-  "total_inmates": 12,
-  "posted_count": 2,
+  "created_at": "2026-12-12T13:06:06.233963-06:00",
+  "total_inmates": 11,
+  "posted_count": 1,
   "inmates": [
     {
-      "data": {
-        "Full Name": "RODRIGUEZ, KEVIN GUADALUPE JR",
-        "Charge 1": "OTHER COUNTY/FELONY",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_RODRIGUEZ_KEVIN_GUADALUPE_JR.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/10/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-10T23:47:23.197292-06:00",
-      "id": 1
-    },
-    {
-      "id": 12,
+      "id": 1,
       "data": {
         "Full Name": "FAUST, ABIGAIL",
         "Charge 1": "SEXUAL MISCONDUCT",
@@ -34,13 +21,13 @@
     },
     {
       "data": {
-        "Full Name": "WILLIAMS, TEDDY",
-        "Charge 1": "POSSESS AMMO/ANY FIREARM - CONVICTION OR ADJUDICATED DELINQUENT FOR CRIME OF VIOLENCE",
-        "Bail": "$100,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_WILLIAMS_TEDDY.jpg",
+        "Full Name": "MAYS, ADREYONA KAUNISE",
+        "Charge 1": "BURGLARY-1ST DEG-DWELLING-OCCUPIED-NON-ACCOMPLICE PRESENT; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
+        "Bail": "$20,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_MAYS_ADREYONA_KAUNISE.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_WILLIAMS_TEDDY.mp4"
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_MAYS_ADREYONA_KAUNISE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -48,13 +35,13 @@
     },
     {
       "data": {
-        "Full Name": "SPOTTEDTHUNDER, JAMES CLARENCE JR",
-        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 - NO; TRESPASS-RETURN TO PROPERTY WITHIN ONE YEAR; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_SPOTTEDTHUNDER_JAMES_CLARENCE_JR.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_SPOTTEDTHUNDER_JAMES_CLARENCE_JR.mp4"
+        "Full Name": "HILL, AARON CHARLES",
+        "Charge 1": "DOMESTIC ASSAULT BY STRANGULATION; DOMESTIC ASSAULT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_HILL_AARON_CHARLES.jpg",
+        "Severity": "",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_HILL_AARON_CHARLES.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -62,13 +49,13 @@
     },
     {
       "data": {
-        "Full Name": "AHMED, MOHAMEDAMIN HAYDAR",
-        "Charge 1": "DANGEROUS WEAPONS - DRIVE BY SHOOTING TOWARD OCCUPIED MOTOR VEHICLE OR BUILDING",
-        "Bail": "$150,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_AHMED_MOHAMEDAMIN_HAYDAR.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_AHMED_MOHAMEDAMIN_HAYDAR.mp4"
+        "Full Name": "ROBINSON, MICHAEL LEE JAMES EARL",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_ROBINSON_MICHAEL_LEE_JAMES_EARL.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_ROBINSON_MICHAEL_LEE_JAMES_EARL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -76,13 +63,13 @@
     },
     {
       "data": {
-        "Full Name": "GRAVES, MARISSA CHRISTINE",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ANY AMOUNT SCHEDULE I/II DRUGS/METABOLITE; NOT CANNABIS/HEMP",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_GRAVES_MARISSA_CHRISTINE.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_GRAVES_MARISSA_CHRISTINE.mp4"
+        "Full Name": "LARA VAZQUEZ, LESLYE DANIELA",
+        "Charge 1": "ASSAULT-2ND DEGREE",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_LARA_VAZQUEZ_LESLYE_DANIELA.jpg",
+        "Severity": "",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_LARA_VAZQUEZ_LESLYE_DANIELA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -90,13 +77,13 @@
     },
     {
       "data": {
-        "Full Name": "YORK, KEVIN DEWAYNE",
-        "Charge 1": "PROHIB F/POSS PISTOL-POSSESS/USE TEAR GAS/STUN GUN; OTHER COUNTY/GM & MISD",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_YORK_KEVIN_DEWAYNE.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_YORK_KEVIN_DEWAYNE.mp4"
+        "Full Name": "WEYAUS, HARRIETT CIARA",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_WEYAUS_HARRIETT_CIARA.jpg",
+        "Severity": "",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_WEYAUS_HARRIETT_CIARA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -104,13 +91,13 @@
     },
     {
       "data": {
-        "Full Name": "COLLINS, CRYSTAL ALISHA",
-        "Charge 1": "OTHER COUNTY/FELONY",
-        "Bail": "$15,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_COLLINS_CRYSTAL_ALISHA.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_COLLINS_CRYSTAL_ALISHA.mp4"
+        "Full Name": "KING, AIDEN JUSTIN",
+        "Charge 1": "DOMESTIC ASSAULT; ASSAULT - 4TH DEG - PHYSICIAN, NURSE OR OTHER EMERGENCY ROOM PERSONNEL; OBSTRUCT LEGAL PROCESS-INTERFERE W/PEACE OFFICER",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_KING_AIDEN_JUSTIN.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_KING_AIDEN_JUSTIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -118,13 +105,13 @@
     },
     {
       "data": {
-        "Full Name": "UTLEY, ALEXANDREA PAMELA",
-        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_UTLEY_ALEXANDREA_PAMELA.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_UTLEY_ALEXANDREA_PAMELA.mp4"
+        "Full Name": "AARON, STEPHON DWAYNE",
+        "Charge 1": "DRUGS - 5TH DEG",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_AARON_STEPHON_DWAYNE.jpg",
+        "Severity": "",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_AARON_STEPHON_DWAYNE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -132,13 +119,13 @@
     },
     {
       "data": {
-        "Full Name": "WASHINGTON, ALIEON ALONTAY",
-        "Charge 1": "WRIT/PROSEQUENDUM; RETURN",
+        "Full Name": "TREPANIER, LEXIE YVONNE",
+        "Charge 1": "DRUGS - 5TH DEG",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_WASHINGTON_ALIEON_ALONTAY.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_WASHINGTON_ALIEON_ALONTAY.mp4"
+        "Mugshot_File": "mugshots/mugshot_TREPANIER_LEXIE_YVONNE.jpg",
+        "Severity": "",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_TREPANIER_LEXIE_YVONNE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -146,13 +133,13 @@
     },
     {
       "data": {
-        "Full Name": "TRAYLOR, RAYCO DELSHAUNE",
-        "Charge 1": "DEPARTMENT OF CORRECTIONS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_TRAYLOR_RAYCO_DELSHAUNE.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_TRAYLOR_RAYCO_DELSHAUNE.mp4"
+        "Full Name": "KAY, MARIN",
+        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_KAY_MARIN.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_KAY_MARIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -160,13 +147,13 @@
     },
     {
       "data": {
-        "Full Name": "SWEET, ELYJAH JAQUAN",
-        "Charge 1": "PENALTY FOR NOT COMPLYING WITH PEACE OFFICER",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_SWEET_ELYJAH_JAQUAN.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/11/2026",
-        "Reel_File": "reels/mugshot_SWEET_ELYJAH_JAQUAN.mp4"
+        "Full Name": "CRAWFORD, CURTIS MALIK",
+        "Charge 1": "THEFT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_CRAWFORD_CURTIS_MALIK.jpg",
+        "Severity": "",
+        "Booking_Date": "12/12/2026",
+        "Reel_File": "reels/mugshot_CRAWFORD_CURTIS_MALIK.mp4"
       },
       "posted": false,
       "posted_at": null,
