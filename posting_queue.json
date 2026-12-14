@@ -1,21 +1,8 @@
 {
-  "created_at": "2026-12-13T12:41:02.818834-06:00",
+  "created_at": "2026-12-14T14:17:00.593082-06:00",
   "total_inmates": 11,
-  "posted_count": 2,
+  "posted_count": 1,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "MAYS, ADREYONA KAUNISE",
-        "Charge 1": "BURGLARY-1ST DEG-DWELLING-OCCUPIED-NON-ACCOMPLICE PRESENT; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
-        "Bail": "$20,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_MAYS_ADREYONA_KAUNISE.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/12/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-12T22:19:08.898572-06:00",
-      "id": 1
-    },
     {
       "data": {
         "Full Name": "RHOADES, AVA RENEE",
@@ -23,22 +10,35 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_RHOADES_AVA_RENEE.jpg",
         "Severity": "",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_RHOADES_AVA_RENEE.mp4"
+        "Booking_Date": "12/13/2026"
       },
       "posted": true,
       "posted_at": "2026-12-13T21:44:10.417824-06:00",
+      "id": 1
+    },
+    {
+      "data": {
+        "Full Name": "RUNNINGSHIELD, RAILLY DUMARCE",
+        "Charge 1": "ASSAULT-3RD DEGREE-SUBSTANTIAL BODILY HARM",
+        "Bail": "$50,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_RUNNINGSHIELD_RAILLY_DUMARCE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_RUNNINGSHIELD_RAILLY_DUMARCE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 2
     },
     {
       "data": {
-        "Full Name": "THAW, HTOO KU",
-        "Charge 1": "DRUGS - 3RD DEGREE",
+        "Full Name": "REED, CATELYNN ANN",
+        "Charge 1": "OTHER COUNTY/FELONY",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_THAW_HTOO_KU.jpg",
-        "Severity": "",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_THAW_HTOO_KU.mp4"
+        "Mugshot_File": "mugshots/mugshot_REED_CATELYNN_ANN.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_REED_CATELYNN_ANN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -46,13 +46,13 @@
     },
     {
       "data": {
-        "Full Name": "WOODS, DIQUAN LEROYCE",
-        "Charge 1": "FALSE INFORMATION TO POLICE - NAME OF ANOTHER; OTHER COUNTY/GM & MISD",
-        "Bail": "$200.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_WOODS_DIQUAN_LEROYCE.jpg",
+        "Full Name": "BORROME, ERICK",
+        "Charge 1": "TRAFFIC - DWI - REFUSE TO SUBMIT TO CHEMICAL TEST; BREATH OR TEST REFUSAL OR FAILURE; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Bail": "$6,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_BORROME_ERICK.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_WOODS_DIQUAN_LEROYCE.mp4"
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_BORROME_ERICK.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -60,13 +60,13 @@
     },
     {
       "data": {
-        "Full Name": "LAMORIE, DAVID CHARLES JR",
-        "Charge 1": "OTHER COUNTY/FELONY; OTHER STATE",
-        "Bail": "$5,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_LAMORIE_DAVID_CHARLES_JR.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_LAMORIE_DAVID_CHARLES_JR.mp4"
+        "Full Name": "SMITH, ARNETT 3RD",
+        "Charge 1": "TRAFFIC - DWI - REFUSE TO SUBMIT TO CHEMICAL TEST; BREATH OR TEST REFUSAL OR FAILURE; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC-DRIVERS LICENSE-DRIVING AFTER CANCELLATION",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_SMITH_ARNETT_3RD.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_SMITH_ARNETT_3RD.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -74,13 +74,13 @@
     },
     {
       "data": {
-        "Full Name": "WASHINGTON, EDWARD RICHARD JR",
-        "Charge 1": "DOMESTIC ASSAULT; THREATS OF VIOLENCE - RECKLESS DISREGARD RISK; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 - NO",
+        "Full Name": "GARCIA, ABRAHAM DEJESUS",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_WASHINGTON_EDWARD_RICHARD_JR.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_WASHINGTON_EDWARD_RICHARD_JR.mp4"
+        "Mugshot_File": "mugshots/mugshot_GARCIA_ABRAHAM_DEJESUS.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_GARCIA_ABRAHAM_DEJESUS.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -88,13 +88,13 @@
     },
     {
       "data": {
-        "Full Name": "BISHIR, TIASIA DASIA LEE",
-        "Charge 1": "CARRY/POSSESS PISTOL W/OUT PERMIT - PUBLIC PLACE - GROSS MISDEMEANOR; SECOND OR SUBSEQUENT - FELONY; TRAFFIC-DRIVERS LICENSE-DRIVING AFTER REVOCATION",
-        "Bail": "$5,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_BISHIR_TIASIA_DASIA_LEE.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_BISHIR_TIASIA_DASIA_LEE.mp4"
+        "Full Name": "BRANT, MAHOGANY BERNICE",
+        "Charge 1": "TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; 1 AGGRAVATING FACTOR; TRAFFIC - DRIVERS LICENSE - DRIVING AFTER REVOCATION",
+        "Bail": "$3,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_BRANT_MAHOGANY_BERNICE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_BRANT_MAHOGANY_BERNICE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -102,13 +102,13 @@
     },
     {
       "data": {
-        "Full Name": "KRAUSE, JADE MARIE",
-        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; OTHER COUNTY/GM & MISD",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_KRAUSE_JADE_MARIE.jpg",
+        "Full Name": "JENKINS, CAMILYA AUTUMN",
+        "Charge 1": "TRAFFIC - DWI - REFUSE TO SUBMIT TO CHEMICAL TEST; BREATH OR TEST REFUSAL OR FAILURE; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_JENKINS_CAMILYA_AUTUMN.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_KRAUSE_JADE_MARIE.mp4"
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_JENKINS_CAMILYA_AUTUMN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -116,13 +116,13 @@
     },
     {
       "data": {
-        "Full Name": "BROLL, TERELL DONALD",
-        "Charge 1": "CRIMINAL SEXUAL CONDUCT - 2ND DEGREE - CONTACT UNDER 14 - ACTOR > 36M OLDER",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_BROLL_TERELL_DONALD.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_BROLL_TERELL_DONALD.mp4"
+        "Full Name": "VEADERKO, JAMES LYLE",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$205.00 CASH BAIL W/O CR",
+        "Mugshot_File": "mugshots/mugshot_VEADERKO_JAMES_LYLE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_VEADERKO_JAMES_LYLE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -130,13 +130,13 @@
     },
     {
       "data": {
-        "Full Name": "BURSEY, REYANNA MONIQUE JADA",
-        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Full Name": "GRAVES, CHELSEA FRANCES",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS; OTHER COUNTY/FELONY",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_BURSEY_REYANNA_MONIQUE_JADA.jpg",
+        "Mugshot_File": "mugshots/mugshot_GRAVES_CHELSEA_FRANCES.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_BURSEY_REYANNA_MONIQUE_JADA.mp4"
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_GRAVES_CHELSEA_FRANCES.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -144,13 +144,13 @@
     },
     {
       "data": {
-        "Full Name": "WRIGHT, MATTHEW ALLEN SR",
-        "Charge 1": "ESCAPE FROM CUSTODY-HELD PURSUANT TO LAWFUL ARREST, WHILE ON CHARGE OR CONVICTION OR; FLEEING A PEACE OFFICER IN A MOTOR VEHICLE; DOMESTIC ABUSE NO CONTACT ORDER - VIOLATE NO CONTACT ORDER - WITHIN 10 YEARS OF PREVIOUS CONVICTION",
-        "Bail": "$100,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_WRIGHT_MATTHEW_ALLEN_SR.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/13/2026",
-        "Reel_File": "reels/mugshot_WRIGHT_MATTHEW_ALLEN_SR.mp4"
+        "Full Name": "ANDERSON, EMMA",
+        "Charge 1": "INTERFERE WITH PRIVACY - ENTER PROPERTY OF ANOTHER TO STARE/PEEP IN WINDOW/APERTURE OF HOME",
+        "Bail": "$3,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_ANDERSON_EMMA.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/14/2026",
+        "Reel_File": "reels/mugshot_ANDERSON_EMMA.mp4"
       },
       "posted": false,
       "posted_at": null,
