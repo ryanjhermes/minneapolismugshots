@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-14T14:17:00.593082-06:00",
-  "total_inmates": 11,
+  "total_inmates": 12,
   "posted_count": 1,
   "inmates": [
     {
@@ -15,6 +15,22 @@
       "posted": true,
       "posted_at": "2026-12-13T21:44:10.417824-06:00",
       "id": 1
+    },
+    {
+      "id": 12,
+      "data": {
+        "Full Name": "HARBERTS, JOSEPH",
+        "Charge 1": "IMPERSONATING A PEACE OFFICER",
+        "Bail": "",
+        "Mugshot_File": "mugshots/mugshot_HARBERTS_JOSEPH.jpg",
+        "Severity": "",
+        "Booking_Date": "12/15/2026",
+        "Description": "The 31-year-old has been charged with 'impersonating a peace officer.'",
+        "Story": "A rural Minnesota man has been charged with impersonating law enforcement after he allegedly pretended to be an ICE agent and attempted to detain a customer at a southern Minnesota bowling alley.\n\nJoseph Harberts, 31, of Trimont, Minnesota, allegedly wore a black hat emblazoned with “ICE Federal Agents” when he allegedly tried to arrest someone at Bowlmor Lanes in Fairmont on Saturday evening.\n\nAccording to the criminal complaint, Harberts presented himself to one witness as an ICE agent and showed a fake badge, and told a second witness he was an ICE agent.\n\nA third witness told police Harberts had approached them and asked if they were Mexican. When the witness responded that they were American, Harberts allegedly said he “might need to grab his handcuffs,” per the complaint.\n\nWhen he was questioned by police, Harberts admitted he was not an ICE agent “but wished her was,” the complaint continues. He also admitted to having a badge and handcuffs at home.\n\nInside his car, a pair of handcuffs and a fake ICE badge was found.\n\nBowlmor Lanes issued a public statement in the wake of the incident, saying it had left the business “angry, shaken, and worried for our patrons.”\n\n“Real or fake, no one has our consent or cooperation to use Bowlmor to target or intimidate our patrons or staff over their immigration status,” the bowling alley said.\n\nThe bowling alley’s manager also told police a similar incident happened with the suspect about six months ago, with the man coming in, flashing an alleged Department of Homeland Security badge and telling people he was ICE, Fairmont PD said earlier on Monday.",
+        "Source_URL": "https://bringmethenews.com/minnesota-news/charges-rural-minnesotan-posed-as-ice-agent-tried-to-detain-bowling-alley-customer"
+      },
+      "posted": false,
+      "posted_at": null
     },
     {
       "data": {
