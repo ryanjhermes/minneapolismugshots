@@ -1,24 +1,8 @@
 {
-  "created_at": "2026-12-16T09:01:08.980747-06:00",
-  "total_inmates": 11,
-  "posted_count": 3,
+  "created_at": "2026-12-17T04:41:06.892960-06:00",
+  "total_inmates": 12,
+  "posted_count": 2,
   "inmates": [
-    {
-      "id": 1,
-      "data": {
-        "Full Name": "HARBERTS, JOSEPH",
-        "Charge 1": "IMPERSONATING A PEACE OFFICER",
-        "Bail": "",
-        "Mugshot_File": "mugshots/mugshot_HARBERTS_JOSEPH.jpg",
-        "Severity": "",
-        "Booking_Date": "12/15/2026",
-        "Description": "The 31-year-old has been charged with 'impersonating a peace officer.'",
-        "Story": "A rural Minnesota man has been charged with impersonating law enforcement after he allegedly pretended to be an ICE agent and attempted to detain a customer at a southern Minnesota bowling alley.\n\nJoseph Harberts, 31, of Trimont, Minnesota, allegedly wore a black hat emblazoned with “ICE Federal Agents” when he allegedly tried to arrest someone at Bowlmor Lanes in Fairmont on Saturday evening.\n\nAccording to the criminal complaint, Harberts presented himself to one witness as an ICE agent and showed a fake badge, and told a second witness he was an ICE agent.\n\nA third witness told police Harberts had approached them and asked if they were Mexican. When the witness responded that they were American, Harberts allegedly said he “might need to grab his handcuffs,” per the complaint.\n\nWhen he was questioned by police, Harberts admitted he was not an ICE agent “but wished her was,” the complaint continues. He also admitted to having a badge and handcuffs at home.\n\nInside his car, a pair of handcuffs and a fake ICE badge was found.\n\nBowlmor Lanes issued a public statement in the wake of the incident, saying it had left the business “angry, shaken, and worried for our patrons.”\n\n“Real or fake, no one has our consent or cooperation to use Bowlmor to target or intimidate our patrons or staff over their immigration status,” the bowling alley said.\n\nThe bowling alley’s manager also told police a similar incident happened with the suspect about six months ago, with the man coming in, flashing an alleged Department of Homeland Security badge and telling people he was ICE, Fairmont PD said earlier on Monday.",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/charges-rural-minnesotan-posed-as-ice-agent-tried-to-detain-bowling-alley-customer"
-      },
-      "posted": true,
-      "posted_at": "2026-12-15T23:52:58.069601-06:00"
-    },
     {
       "data": {
         "Full Name": "TAYLOR, DESIREE LYNN",
@@ -26,12 +10,11 @@
         "Bail": "$3,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_TAYLOR_DESIREE_LYNN.jpg",
         "Severity": "",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_TAYLOR_DESIREE_LYNN.mp4"
+        "Booking_Date": "12/16/2026"
       },
       "posted": true,
       "posted_at": "2026-12-16T14:59:55.746359-06:00",
-      "id": 2
+      "id": 1
     },
     {
       "data": {
@@ -40,22 +23,35 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_LOFTON_FRANTZ_WILLIAM.jpg",
         "Severity": "",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_LOFTON_FRANTZ_WILLIAM.mp4"
+        "Booking_Date": "12/16/2026"
       },
       "posted": true,
       "posted_at": "2026-12-16T19:46:11.781636-06:00",
+      "id": 2
+    },
+    {
+      "data": {
+        "Full Name": "QUINN, NATASHA THERESE",
+        "Charge 1": "BURGLARY-2ND DEGREE-DWELLING; DAMAGE TO PROPERTY - 1ST DEGREE - VALUE REDUCED OVER $1000; MAIL THEFT-INTENTIONALLY REMOVES MAIL ADDRESSED TO ANOTHER WITHOUT CLAIM OF RIGHT",
+        "Bail": "$40,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_QUINN_NATASHA_THERESE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_QUINN_NATASHA_THERESE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 3
     },
     {
       "data": {
-        "Full Name": "BAHENA ROMERO, JOSUE JERSAHIN",
-        "Charge 1": "DOMESTIC ASSAULT; DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_BAHENA_ROMERO_JOSUE_JERSAHIN.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_BAHENA_ROMERO_JOSUE_JERSAHIN.mp4"
+        "Full Name": "RILEY, DERRON MICHAEL",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$900.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_RILEY_DERRON_MICHAEL.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_RILEY_DERRON_MICHAEL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -63,13 +59,13 @@
     },
     {
       "data": {
-        "Full Name": "VICK, EDWARD LEON",
-        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
-        "Bail": "$4,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_VICK_EDWARD_LEON.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_VICK_EDWARD_LEON.mp4"
+        "Full Name": "RILEY, HENDRICK MARVIN",
+        "Charge 1": "ASSAULT-2ND DEGREE; WEAPONS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_RILEY_HENDRICK_MARVIN.jpg",
+        "Severity": "",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_RILEY_HENDRICK_MARVIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -77,13 +73,13 @@
     },
     {
       "data": {
-        "Full Name": "VICK, EDWARD LEON",
-        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
-        "Bail": "$4,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_VICK_EDWARD_LEON.jpg",
+        "Full Name": "DHISOW, MOHAMED HASSAN",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_DHISOW_MOHAMED_HASSAN.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_VICK_EDWARD_LEON.mp4"
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_DHISOW_MOHAMED_HASSAN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -91,13 +87,13 @@
     },
     {
       "data": {
-        "Full Name": "PIERCE, DOMINIC ANTONIO",
-        "Charge 1": "WEAPONS; POSSESS AMMO/ANY FIREARM - CONVICTION OR ADJUDICATED DELINQUENT FOR CRIME OF VIOLENCE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_PIERCE_DOMINIC_ANTONIO.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_PIERCE_DOMINIC_ANTONIO.mp4"
+        "Full Name": "CARRUTHERS, VALLERIE PRICILLIA",
+        "Charge 1": "LOITER W/INTENT TO SOLICIT ANY ACT PROHIBITED BY LAW; OTHER COUNTY/GM & MISD",
+        "Bail": "$300.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_CARRUTHERS_VALLERIE_PRICILLIA.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_CARRUTHERS_VALLERIE_PRICILLIA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -105,13 +101,13 @@
     },
     {
       "data": {
-        "Full Name": "ANTIEL, CHRISTOPHER MICHAEL",
-        "Charge 1": "DRUGS - 5TH DEG; OTHER COUNTY/FELONY; OTHER COUNTY/GM & MISD",
-        "Bail": "$1,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_ANTIEL_CHRISTOPHER_MICHAEL.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_ANTIEL_CHRISTOPHER_MICHAEL.mp4"
+        "Full Name": "GORDON, KIMBERLY DENEESHIA",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_GORDON_KIMBERLY_DENEESHIA.jpg",
+        "Severity": "",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_GORDON_KIMBERLY_DENEESHIA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -119,13 +115,13 @@
     },
     {
       "data": {
-        "Full Name": "NICHOLS, TEMEKA MICHELLE",
-        "Charge 1": "ASSAULT 4TH DEGREE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_NICHOLS_TEMEKA_MICHELLE.jpg",
-        "Severity": "",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_NICHOLS_TEMEKA_MICHELLE.mp4"
+        "Full Name": "HEADBIRD, RAIN MARIE",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_HEADBIRD_RAIN_MARIE.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_HEADBIRD_RAIN_MARIE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -133,13 +129,13 @@
     },
     {
       "data": {
-        "Full Name": "CAMPBELL, WILLIE DEVON",
-        "Charge 1": "LOITER WITH AN OPEN BOTTLE; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_CAMPBELL_WILLIE_DEVON.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_CAMPBELL_WILLIE_DEVON.mp4"
+        "Full Name": "OSMAN, ABDULLAHI KULMIYE",
+        "Charge 1": "DAMAGE TO PROPERTY - 3RD DEGREE - REDUCE VALUE $501-$1000; ASSAULT-5TH DEGREE-FEAR OF BODILY HARM OR DEATH",
+        "Bail": "$3,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_OSMAN_ABDULLAHI_KULMIYE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_OSMAN_ABDULLAHI_KULMIYE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -147,17 +143,31 @@
     },
     {
       "data": {
-        "Full Name": "BELT-FIELDS, DAQUAN RASHAD",
-        "Charge 1": "OTHER COUNTY/GM & MISD",
-        "Bail": "$100.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_BELT-FIELDS_DAQUAN_RASHAD.jpg",
+        "Full Name": "ELG, ZACHARY ALAN",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; 1 AGGRAVATING FACTOR",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_ELG_ZACHARY_ALAN.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/16/2026",
-        "Reel_File": "reels/mugshot_BELT-FIELDS_DAQUAN_RASHAD.mp4"
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_ELG_ZACHARY_ALAN.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 11
+    },
+    {
+      "data": {
+        "Full Name": "PERO, ISAIAH JAMES",
+        "Charge 1": "PREDATORY OFFENDERS - REGISTRATION REQUIRED",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_PERO_ISAIAH_JAMES.jpg",
+        "Severity": "",
+        "Booking_Date": "12/17/2026",
+        "Reel_File": "reels/mugshot_PERO_ISAIAH_JAMES.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 12
     }
   ]
 }
