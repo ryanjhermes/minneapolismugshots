@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-18T04:11:13.815600-06:00",
   "total_inmates": 13,
-  "posted_count": 4,
+  "posted_count": 5,
   "inmates": [
     {
       "data": {
@@ -66,8 +66,8 @@
         "Booking_Date": "12/18/2026",
         "Reel_File": "reels/mugshot_BROOKS_DUANE_JONATHAN.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-18T15:52:54.207038-06:00",
       "id": 5
     },
     {
