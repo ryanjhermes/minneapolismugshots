@@ -1,34 +1,8 @@
 {
-  "created_at": "2026-12-17T04:41:06.892960-06:00",
-  "total_inmates": 12,
-  "posted_count": 5,
+  "created_at": "2026-12-18T04:11:13.815600-06:00",
+  "total_inmates": 13,
+  "posted_count": 3,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "TAYLOR, DESIREE LYNN",
-        "Charge 1": "DRUGS - 5TH DEG; FALSE INFORMATION TO POLICE - NAME OF ANOTHER; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_TAYLOR_DESIREE_LYNN.jpg",
-        "Severity": "",
-        "Booking_Date": "12/16/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-16T14:59:55.746359-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "LOFTON, FRANTZ WILLIAM",
-        "Charge 1": "DRIVING AFTER CANCELLATION IPS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_LOFTON_FRANTZ_WILLIAM.jpg",
-        "Severity": "",
-        "Booking_Date": "12/16/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-16T19:46:11.781636-06:00",
-      "id": 2
-    },
     {
       "data": {
         "Full Name": "QUINN, NATASHA THERESE",
@@ -36,12 +10,11 @@
         "Bail": "$40,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_QUINN_NATASHA_THERESE.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_QUINN_NATASHA_THERESE.mp4"
+        "Booking_Date": "12/17/2026"
       },
       "posted": true,
       "posted_at": "2026-12-17T11:54:05.931685-06:00",
-      "id": 3
+      "id": 1
     },
     {
       "data": {
@@ -50,12 +23,11 @@
         "Bail": "$900.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_RILEY_DERRON_MICHAEL.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_RILEY_DERRON_MICHAEL.mp4"
+        "Booking_Date": "12/17/2026"
       },
       "posted": true,
       "posted_at": "2026-12-17T16:00:15.745573-06:00",
-      "id": 4
+      "id": 2
     },
     {
       "data": {
@@ -64,22 +36,49 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_RILEY_HENDRICK_MARVIN.jpg",
         "Severity": "",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_RILEY_HENDRICK_MARVIN.mp4"
+        "Booking_Date": "12/17/2026"
       },
       "posted": true,
       "posted_at": "2026-12-17T19:26:35.796719-06:00",
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "CLOPTON, CHARLES MARQECE",
+        "Charge 1": "THEFT-TAKE/DRIVE MOTOR VEHICLE-NO OWNER CONSENT; BURGLARY - 3RD DEGREE - ENTERS W/OUT CONSENT WITH INTENT TO STEAL/COMMIT FELONY OR GROSS MISDEMEANOR",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_CLOPTON_CHARLES_MARQECE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_CLOPTON_CHARLES_MARQECE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "Full Name": "BROOKS, DUANE JONATHAN",
+        "Charge 1": "WEAPONS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_BROOKS_DUANE_JONATHAN.jpg",
+        "Severity": "",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_BROOKS_DUANE_JONATHAN.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 5
     },
     {
       "data": {
-        "Full Name": "DHISOW, MOHAMED HASSAN",
-        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_DHISOW_MOHAMED_HASSAN.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_DHISOW_MOHAMED_HASSAN.mp4"
+        "Full Name": "BUCK, AIYANA ANN",
+        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; TAMPER WITH MOTOR VEHICLE-RIDE IN/ON-W/O OWNER PERMISSION; BURGLARY - 4TH DEGREE - ENTERS BUILDING OPEN TO PUBLIC; WITH INTENT TO STEAL; DIRECTLY OR ACCOMPLICE",
+        "Bail": "$5,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_BUCK_AIYANA_ANN.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_BUCK_AIYANA_ANN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -87,13 +86,13 @@
     },
     {
       "data": {
-        "Full Name": "CARRUTHERS, VALLERIE PRICILLIA",
-        "Charge 1": "LOITER W/INTENT TO SOLICIT ANY ACT PROHIBITED BY LAW; OTHER COUNTY/GM & MISD",
+        "Full Name": "DENNISON, JOSHUA JAMES",
+        "Charge 1": "DAMAGE TO PROPERTY-4TH DEG-INTENTIONAL DAMAGE-OTHER CIRCUMSTANCES; DISORDERLY CONDUCT - BRAWLING OR FIGHTING; OBSTRUCT LEGAL PROCESS-LAWFUL EXECUTION LEGAL PROCESS",
         "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_CARRUTHERS_VALLERIE_PRICILLIA.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_CARRUTHERS_VALLERIE_PRICILLIA.mp4"
+        "Mugshot_File": "mugshots/mugshot_DENNISON_JOSHUA_JAMES.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_DENNISON_JOSHUA_JAMES.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -101,13 +100,13 @@
     },
     {
       "data": {
-        "Full Name": "GORDON, KIMBERLY DENEESHIA",
-        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_GORDON_KIMBERLY_DENEESHIA.jpg",
-        "Severity": "",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_GORDON_KIMBERLY_DENEESHIA.mp4"
+        "Full Name": "POPLAWSKI, JOSHUA MICHAEL",
+        "Charge 1": "BURGLARY - 3RD DEGREE - ENTERS W/OUT CONSENT WITH INTENT TO STEAL/COMMIT FELONY OR GROSS MISDEMEANOR; DAMAGE TO PROPERTY - 1ST DEGREE - VALUE REDUCED OVER $1000",
+        "Bail": "$5,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_POPLAWSKI_JOSHUA_MICHAEL.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_POPLAWSKI_JOSHUA_MICHAEL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -115,13 +114,13 @@
     },
     {
       "data": {
-        "Full Name": "HEADBIRD, RAIN MARIE",
-        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_HEADBIRD_RAIN_MARIE.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_HEADBIRD_RAIN_MARIE.mp4"
+        "Full Name": "JORGENSEN, JENNIFER ANNE",
+        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
+        "Bail": "$5,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_JORGENSEN_JENNIFER_ANNE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_JORGENSEN_JENNIFER_ANNE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -129,13 +128,13 @@
     },
     {
       "data": {
-        "Full Name": "OSMAN, ABDULLAHI KULMIYE",
-        "Charge 1": "DAMAGE TO PROPERTY - 3RD DEGREE - REDUCE VALUE $501-$1000; ASSAULT-5TH DEGREE-FEAR OF BODILY HARM OR DEATH",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_OSMAN_ABDULLAHI_KULMIYE.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_OSMAN_ABDULLAHI_KULMIYE.mp4"
+        "Full Name": "KIRBY, DARRIAN FAYE",
+        "Charge 1": "OTHER COUNTY/FELONY",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_KIRBY_DARRIAN_FAYE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_KIRBY_DARRIAN_FAYE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -143,13 +142,13 @@
     },
     {
       "data": {
-        "Full Name": "ELG, ZACHARY ALAN",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; 1 AGGRAVATING FACTOR",
-        "Bail": "$12,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_ELG_ZACHARY_ALAN.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_ELG_ZACHARY_ALAN.mp4"
+        "Full Name": "BAHENA ROMERO, JOSUE JERSAHIN",
+        "Charge 1": "OBSTRUCTING LEGAL PROCESS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_BAHENA_ROMERO_JOSUE_JERSAHIN.jpg",
+        "Severity": "",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_BAHENA_ROMERO_JOSUE_JERSAHIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -157,17 +156,31 @@
     },
     {
       "data": {
-        "Full Name": "PERO, ISAIAH JAMES",
-        "Charge 1": "PREDATORY OFFENDERS - REGISTRATION REQUIRED",
+        "Full Name": "NESENSON, JOHN JAMES",
+        "Charge 1": "DOMESTIC ABUSE - VIOLATE ORDER FOR PROTECTION-MISDEMEANOR",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_PERO_ISAIAH_JAMES.jpg",
-        "Severity": "",
-        "Booking_Date": "12/17/2026",
-        "Reel_File": "reels/mugshot_PERO_ISAIAH_JAMES.mp4"
+        "Mugshot_File": "mugshots/mugshot_NESENSON_JOHN_JAMES.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_NESENSON_JOHN_JAMES.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 12
+    },
+    {
+      "data": {
+        "Full Name": "MOHAMED, AYUB YUSUF",
+        "Charge 1": "WEAPONS-CARRY WEAPONS WITHOUT PERMIT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_MOHAMED_AYUB_YUSUF.jpg",
+        "Severity": "",
+        "Booking_Date": "12/18/2026",
+        "Reel_File": "reels/mugshot_MOHAMED_AYUB_YUSUF.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 13
     }
   ]
 }
