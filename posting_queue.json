@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-19T03:46:07.515335-06:00",
   "total_inmates": 13,
-  "posted_count": 4,
+  "posted_count": 5,
   "inmates": [
     {
       "data": {
@@ -66,8 +66,8 @@
         "Booking_Date": "12/19/2026",
         "Reel_File": "reels/mugshot_LAMONT_SARA_RENAE.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-19T14:12:50.490683-06:00",
       "id": 5
     },
     {
