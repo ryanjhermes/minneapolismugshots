@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-18T04:11:13.815600-06:00",
   "total_inmates": 13,
-  "posted_count": 5,
+  "posted_count": 6,
   "inmates": [
     {
       "data": {
@@ -80,8 +80,8 @@
         "Booking_Date": "12/18/2026",
         "Reel_File": "reels/mugshot_BUCK_AIYANA_ANN.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-18T19:13:04.105614-06:00",
       "id": 6
     },
     {
