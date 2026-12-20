@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-20T03:52:50.121285-06:00",
   "total_inmates": 14,
-  "posted_count": 4,
+  "posted_count": 5,
   "inmates": [
     {
       "data": {
@@ -65,8 +65,8 @@
         "Booking_Date": "12/20/2026",
         "Reel_File": "reels/mugshot_HENDERSON_LAVONTE_EDWARD.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-20T11:12:56.475264-06:00",
       "id": 5
     },
     {
