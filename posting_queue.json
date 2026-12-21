@@ -1,60 +1,8 @@
 {
-  "created_at": "2026-12-20T03:52:50.121285-06:00",
-  "total_inmates": 14,
-  "posted_count": 7,
+  "created_at": "2026-12-21T05:19:19.478479-06:00",
+  "total_inmates": 13,
+  "posted_count": 3,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "MOHAMED, ABSHIR OSMAN",
-        "Charge 1": "OBSTRUCT LEGAL PROCESS-INTERFERE W/PEACE OFFICER; TRESPASS-RETURN TO PROPERTY WITHIN ONE YEAR; LOITER WITH AN OPEN BOTTLE",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_MOHAMED_ABSHIR_OSMAN.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/19/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-19T10:56:19.821735-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "LAMONT, SARA RENAE",
-        "Charge 1": "OTHER COUNTY/FELONY; OTHER COUNTY/GM & MISD",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_LAMONT_SARA_RENAE.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/19/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-19T14:12:50.490683-06:00",
-      "id": 2
-    },
-    {
-      "data": {
-        "Full Name": "TURNER, CLIFFORD DARNELL JR",
-        "Charge 1": "WEAPONS-CARRY WEAPONS WITHOUT PERMIT",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_TURNER_CLIFFORD_DARNELL_JR.jpg",
-        "Severity": "",
-        "Booking_Date": "12/19/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-19T17:51:11.944429-06:00",
-      "id": 3
-    },
-    {
-      "data": {
-        "Full Name": "KUBI, ELIJAH MPOLESHA",
-        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; TRAFFIC REGULATION - INSURANCE - POSSESSION OF INVALID, ALTERED, OR FICTITIOUS INSURANCE ID CARD; Traffic Regulation - Fail to Yield Right of Way to Cross Traffic - Uncontrolled T-intersection",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_KUBI_ELIJAH_MPOLESHA.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/19/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-19T22:48:18.760427-06:00",
-      "id": 4
-    },
     {
       "data": {
         "Full Name": "HENDERSON, LAVONTE EDWARD",
@@ -62,12 +10,11 @@
         "Bail": "$6,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_HENDERSON_LAVONTE_EDWARD.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_HENDERSON_LAVONTE_EDWARD.mp4"
+        "Booking_Date": "12/20/2026"
       },
       "posted": true,
       "posted_at": "2026-12-20T11:12:56.475264-06:00",
-      "id": 5
+      "id": 1
     },
     {
       "data": {
@@ -76,12 +23,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_RICHARDSON_MALEEK_DARNELL_DANTE.jpg",
         "Severity": "",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_RICHARDSON_MALEEK_DARNELL_DANTE.mp4"
+        "Booking_Date": "12/20/2026"
       },
       "posted": true,
       "posted_at": "2026-12-20T15:30:07.228904-06:00",
-      "id": 6
+      "id": 2
     },
     {
       "data": {
@@ -90,22 +36,77 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_BROWN_SHANARA_MONET.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_BROWN_SHANARA_MONET.mp4"
+        "Booking_Date": "12/20/2026"
       },
       "posted": true,
       "posted_at": "2026-12-20T19:10:02.502596-06:00",
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "HELMS, JAMIN JACE",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_HELMS_JAMIN_JACE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_HELMS_JAMIN_JACE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "Full Name": "ABUKAR, SIHAN ABOULAHI",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_ABUKAR_SIHAN_ABOULAHI.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_ABUKAR_SIHAN_ABOULAHI.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 5
+    },
+    {
+      "data": {
+        "Full Name": "SUHR, ANISSA MESHELLE",
+        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED; LOITER WITH AN OPEN BOTTLE; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
+        "Bail": "$1,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_SUHR_ANISSA_MESHELLE.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_SUHR_ANISSA_MESHELLE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 6
+    },
+    {
+      "data": {
+        "Full Name": "MOHAMOUD, HAFSA SAEED",
+        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ANY AMOUNT SCHEDULE I/II DRUGS/METABOLITE; NOT CANNABIS/HEMP; TRAFFIC COLLISION - DRIVER INVOLVED FAILS TO STOP FOR COLLISION - DRIVEN OR ATTENDED VEHICLE",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_MOHAMOUD_HAFSA_SAEED.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_MOHAMOUD_HAFSA_SAEED.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 7
     },
     {
       "data": {
-        "Full Name": "GWYNN, RADARRIUS LARON",
-        "Charge 1": "FLEEING A PEACE OFFICER BY A MEANS OTHER THAN A MOTOR VEHICLE; ASSAULT-5TH DEGREE-MISDEMEANOR; OBSTRUCT LEGAL PROCESS-INTERFERE W/PEACE OFFICER",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_GWYNN_RADARRIUS_LARON.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_GWYNN_RADARRIUS_LARON.mp4"
+        "Full Name": "FAIRBANKS, CLARISSA ANNETTE",
+        "Charge 1": "RECEIVING/CONCEALING STOLEN PROPERTY",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_FAIRBANKS_CLARISSA_ANNETTE.jpg",
+        "Severity": "",
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_FAIRBANKS_CLARISSA_ANNETTE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -113,13 +114,13 @@
     },
     {
       "data": {
-        "Full Name": "DAVIS-WILSON, TONI ANTONETTE",
-        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_DAVIS-WILSON_TONI_ANTONETTE.jpg",
+        "Full Name": "TAMBA, JOSIAH GIFT",
+        "Charge 1": "OBSTRUCT LEGAL PROCESS-INTERFERE W/PEACE OFFICER; TRAFFIC REGULATION - DRIVER MUST CARRY PROOF OF INSURANCE WHEN OPERATING VEHICLE; TRAFFIC-DRIVERS LICENSE-DRIVING AFTER REVOCATION",
+        "Bail": "$300.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_TAMBA_JOSIAH_GIFT.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_DAVIS-WILSON_TONI_ANTONETTE.mp4"
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_TAMBA_JOSIAH_GIFT.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -127,13 +128,13 @@
     },
     {
       "data": {
-        "Full Name": "HANSEN, DERRICK PAUL",
-        "Charge 1": "DRUGS - 5TH DEG",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_HANSEN_DERRICK_PAUL.jpg",
-        "Severity": "",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_HANSEN_DERRICK_PAUL.mp4"
+        "Full Name": "LUMBI LUMBI, JEFFERSON ANIBAL",
+        "Charge 1": "TRAFFIC-DRIVERS LICENSE-DRIVING AFTER REVOCATION; GIVE PEACE OFFICER FALSE NAME/BIRTHDATE/ID CARD",
+        "Bail": "$1,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_LUMBI_LUMBI_JEFFERSON_ANIBAL.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_LUMBI_LUMBI_JEFFERSON_ANIBAL.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -141,13 +142,13 @@
     },
     {
       "data": {
-        "Full Name": "ADHARI, CHRISTINA DEENANATH",
-        "Charge 1": "TRAFFIC - DWI - SECOND-DEGREE DRIVING WHILE IMPAIRED; 2 OR MORE AGGRAVATING FACTORS",
-        "Bail": "$12,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_ADHARI_CHRISTINA_DEENANATH.jpg",
+        "Full Name": "MCALLISTER, DEJA LYNN",
+        "Charge 1": "DRUGS - 5TH DEG; OTHER COUNTY/GM & MISD; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
+        "Bail": "$300.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_MCALLISTER_DEJA_LYNN.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_ADHARI_CHRISTINA_DEENANATH.mp4"
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_MCALLISTER_DEJA_LYNN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -155,13 +156,13 @@
     },
     {
       "data": {
-        "Full Name": "JOHNSON, MICHAEL MARNELL JR",
-        "Charge 1": "TRESPASS-OCCUPY/ENTER DWELLING/LOCKED/POSTED BUILD",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_JOHNSON_MICHAEL_MARNELL_JR.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_JOHNSON_MICHAEL_MARNELL_JR.mp4"
+        "Full Name": "MOREY-FOSTER, DEA JA VONNISE",
+        "Charge 1": "THEFT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_MOREY-FOSTER_DEA_JA_VONNISE.jpg",
+        "Severity": "",
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_MOREY-FOSTER_DEA_JA_VONNISE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -169,31 +170,17 @@
     },
     {
       "data": {
-        "Full Name": "HINKE, MAKENZIE RUTH",
-        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH; DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER; DISORDERLY CONDUCT",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_HINKE_MAKENZIE_RUTH.jpg",
+        "Full Name": "BLOMMER, DESEAN JOSEPH",
+        "Charge 1": "8 HOUR RELEASE VIOLATION",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_BLOMMER_DESEAN_JOSEPH.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_HINKE_MAKENZIE_RUTH.mp4"
+        "Booking_Date": "12/21/2026",
+        "Reel_File": "reels/mugshot_BLOMMER_DESEAN_JOSEPH.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 13
-    },
-    {
-      "data": {
-        "Full Name": "CANONGO AGUILAR, MELISSA",
-        "Charge 1": "ASSAULT-2ND DEGREE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_CANONGO_AGUILAR_MELISSA.jpg",
-        "Severity": "",
-        "Booking_Date": "12/20/2026",
-        "Reel_File": "reels/mugshot_CANONGO_AGUILAR_MELISSA.mp4"
-      },
-      "posted": false,
-      "posted_at": null,
-      "id": 14
     }
   ]
 }
