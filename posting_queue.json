@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-23T05:04:21.530607-06:00",
   "total_inmates": 12,
-  "posted_count": 2,
+  "posted_count": 3,
   "inmates": [
     {
       "data": {
@@ -39,8 +39,8 @@
         "Booking_Date": "12/23/2026",
         "Reel_File": "reels/mugshot_PARKER_MADELINE_ROSE.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-23T12:57:29.051086-06:00",
       "id": 3
     },
     {
