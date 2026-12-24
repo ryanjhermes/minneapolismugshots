@@ -1,34 +1,8 @@
 {
-  "created_at": "2026-12-23T05:04:21.530607-06:00",
-  "total_inmates": 12,
-  "posted_count": 5,
+  "created_at": "2026-12-24T05:03:12.049568-06:00",
+  "total_inmates": 13,
+  "posted_count": 3,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "WILLIAMS, VANITA",
-        "Charge 1": "GIVE PEACE OFFICER FALSE NAME/BIRTHDATE/ID CARD; OVERWORK/MISTREAT ANIMALS-TORTURE-M; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_WILLIAMS_VANITA.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/22/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-22T13:11:54.548157-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "ALI, ISMAIL YUSUF",
-        "Charge 1": "THREATS OF VIOLENCE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_ALI_ISMAIL_YUSUF.jpg",
-        "Severity": "",
-        "Booking_Date": "12/22/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-22T18:23:49.166420-06:00",
-      "id": 2
-    },
     {
       "data": {
         "Full Name": "PARKER, MADELINE ROSE",
@@ -36,12 +10,11 @@
         "Bail": "$300.00 CASH BAIL W/O CR",
         "Mugshot_File": "mugshots/mugshot_PARKER_MADELINE_ROSE.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_PARKER_MADELINE_ROSE.mp4"
+        "Booking_Date": "12/23/2026"
       },
       "posted": true,
       "posted_at": "2026-12-23T12:57:29.051086-06:00",
-      "id": 3
+      "id": 1
     },
     {
       "data": {
@@ -50,12 +23,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_TURNAGE_SANTANA_TERRELL.jpg",
         "Severity": "",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_TURNAGE_SANTANA_TERRELL.mp4"
+        "Booking_Date": "12/23/2026"
       },
       "posted": true,
       "posted_at": "2026-12-23T17:43:21.531872-06:00",
-      "id": 4
+      "id": 2
     },
     {
       "data": {
@@ -64,22 +36,49 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_VALENZUELA_VIVIANA_LOVEY.jpg",
         "Severity": "",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_VALENZUELA_VIVIANA_LOVEY.mp4"
+        "Booking_Date": "12/23/2026"
       },
       "posted": true,
       "posted_at": "2026-12-23T23:55:14.833813-06:00",
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "SMITH, GRACE KATHLEEN",
+        "Charge 1": "DRUGS - 2ND DEGREE - POSSESS 6 GRAMS OR MORE; 50 DOSAGE UNITS OR MORE; FENTANYL OR HEROIN; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$30,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_SMITH_GRACE_KATHLEEN.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_SMITH_GRACE_KATHLEEN.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "Full Name": "DUCAT, SAMUEL TOWNE",
+        "Charge 1": "OTHER COUNTY/GM & MISD",
+        "Bail": "$600.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_DUCAT_SAMUEL_TOWNE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_DUCAT_SAMUEL_TOWNE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 5
     },
     {
       "data": {
-        "Full Name": "MCQUADE, OSKAR ALDEN",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
-        "Bail": "$4,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_MCQUADE_OSKAR_ALDEN.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_MCQUADE_OSKAR_ALDEN.mp4"
+        "Full Name": "CARDENAS PIZZARO, LUIS VICENTE",
+        "Charge 1": "FLEEING A POLICE OFFICER IN MV",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_CARDENAS_PIZZARO_LUIS_VICENTE.jpg",
+        "Severity": "",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_CARDENAS_PIZZARO_LUIS_VICENTE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -87,13 +86,13 @@
     },
     {
       "data": {
-        "Full Name": "VAUGHN, XZAYBEON TRAYSHAWN",
-        "Charge 1": "AGGRAVATED ROBBERY",
+        "Full Name": "BUCKNER, TATYANNA EUSTACIA",
+        "Charge 1": "FLEEING A POLICE OFFICER IN MV",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_VAUGHN_XZAYBEON_TRAYSHAWN.jpg",
+        "Mugshot_File": "mugshots/mugshot_BUCKNER_TATYANNA_EUSTACIA.jpg",
         "Severity": "",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_VAUGHN_XZAYBEON_TRAYSHAWN.mp4"
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_BUCKNER_TATYANNA_EUSTACIA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -101,13 +100,13 @@
     },
     {
       "data": {
-        "Full Name": "ASH, WAYNE LEE JR",
-        "Charge 1": "DOMESTIC ABUSE NO CONTACT ORDERS; DOMESTIC ABUSE - VIOLATE ORDER FOR PROTECTION",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_ASH_WAYNE_LEE_JR.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_ASH_WAYNE_LEE_JR.mp4"
+        "Full Name": "SANCHEZ POOT, CARLOS ANTONIO",
+        "Charge 1": "DOMESTIC ASSAULT BY STRANGULATION",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_SANCHEZ_POOT_CARLOS_ANTONIO.jpg",
+        "Severity": "",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_SANCHEZ_POOT_CARLOS_ANTONIO.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -115,13 +114,13 @@
     },
     {
       "data": {
-        "Full Name": "VALENZUELA, MARIAH NICOLE",
-        "Charge 1": "ASSAULT-2ND DEGREE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_VALENZUELA_MARIAH_NICOLE.jpg",
-        "Severity": "",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_VALENZUELA_MARIAH_NICOLE.mp4"
+        "Full Name": "POWERS, ROBERT LEE",
+        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_POWERS_ROBERT_LEE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_POWERS_ROBERT_LEE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -129,13 +128,13 @@
     },
     {
       "data": {
-        "Full Name": "TOPPS, KWAME APPIAH",
-        "Charge 1": "DRIVING AFTER CANCELLATION IPS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_TOPPS_KWAME_APPIAH.jpg",
-        "Severity": "",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_TOPPS_KWAME_APPIAH.mp4"
+        "Full Name": "QUISHPI MOROCHO, YEISON ALEXANDER",
+        "Charge 1": "DOMESTIC ASSAULT; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS; TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_QUISHPI_MOROCHO_YEISON_ALEXANDER.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_QUISHPI_MOROCHO_YEISON_ALEXANDER.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -143,13 +142,12 @@
     },
     {
       "data": {
-        "Full Name": "REDMON, EMERY DIJON",
-        "Charge 1": "DOMESTIC ABUSE NO CONTACT ORDERS",
+        "Full Name": "SEALS, DAEVON JARTARIN",
+        "Charge 1": "No charge listed",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_REDMON_EMERY_DIJON.jpg",
-        "Severity": "",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_REDMON_EMERY_DIJON.mp4"
+        "Mugshot_File": "mugshots/mugshot_SEALS_DAEVON_JARTARIN.jpg",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_SEALS_DAEVON_JARTARIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -157,17 +155,29 @@
     },
     {
       "data": {
-        "Full Name": "FISHER, RAYMOND MATTHEW",
-        "Charge 1": "DRUGS - 5TH DEG",
+        "Full Name": "PAGUAY QUISPE, ALEXANDER CHRISTOPHER",
+        "Charge 1": "No charge listed",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_FISHER_RAYMOND_MATTHEW.jpg",
-        "Severity": "",
-        "Booking_Date": "12/23/2026",
-        "Reel_File": "reels/mugshot_FISHER_RAYMOND_MATTHEW.mp4"
+        "Mugshot_File": "mugshots/mugshot_PAGUAY_QUISPE_ALEXANDER_CHRISTOPHER.jpg",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_PAGUAY_QUISPE_ALEXANDER_CHRISTOPHER.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 12
+    },
+    {
+      "data": {
+        "Full Name": "YADESSA, HAWI BIRRI",
+        "Charge 1": "No charge listed",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_YADESSA_HAWI_BIRRI.jpg",
+        "Booking_Date": "12/24/2026",
+        "Reel_File": "reels/mugshot_YADESSA_HAWI_BIRRI.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 13
     }
   ]
 }
