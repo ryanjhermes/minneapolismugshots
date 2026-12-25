@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-24T05:03:12.049568-06:00",
   "total_inmates": 13,
-  "posted_count": 5,
+  "posted_count": 6,
   "inmates": [
     {
       "data": {
@@ -80,8 +80,8 @@
         "Booking_Date": "12/24/2026",
         "Reel_File": "reels/mugshot_CARDENAS_PIZZARO_LUIS_VICENTE.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-24T23:47:12.716725-06:00",
       "id": 6
     },
     {
