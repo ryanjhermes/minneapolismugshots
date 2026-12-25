@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-25T05:14:14.036900-06:00",
   "total_inmates": 13,
-  "posted_count": 4,
+  "posted_count": 5,
   "inmates": [
     {
       "data": {
@@ -66,8 +66,8 @@
         "Booking_Date": "12/25/2026",
         "Reel_File": "reels/mugshot_NELSON_TRAVISE_MOTAGUE.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-25T17:25:04.588949-06:00",
       "id": 5
     },
     {
