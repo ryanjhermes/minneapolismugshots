@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-25T05:14:14.036900-06:00",
-  "total_inmates": 13,
+  "total_inmates": 14,
   "posted_count": 6,
   "inmates": [
     {
@@ -83,6 +83,22 @@
       "posted": true,
       "posted_at": "2026-12-25T23:41:31.125587-06:00",
       "id": 6
+    },
+    {
+      "id": 14,
+      "data": {
+        "Full Name": "SAID, HAMZA",
+        "Charge 1": "UNLAWFUL POSSESSION OF A MACHINE GUN",
+        "Bail": "",
+        "Mugshot_File": "mugshots/mugshot_SAID_HAMZA.jpg",
+        "Severity": "",
+        "Booking_Date": "12/26/2026",
+        "Description": "The 22-year-old opened fire outside the Wayzata High School graduation.",
+        "Story": "A man has been sentenced to more than eight years in prison after opening fire outside the Wayzata High School graduation.\n\nThe U.S. Attorney’s Office of Minnesota announced that Hamza Said, 22, of Minneapolis, was sentenced to 100 months this week for unlawful possession of a machine gun, which came after he opened fire outside Mariucci Arena at the University of Minnesota on May 30, 2025.\n\nThe arena was hosting the graduation ceremony when several young men began arguing outside the arena shortly after the event had ended. Said then opened fire, injuring two men aged 49 and 19, and sparking widespread panic in the area.\n\nOf the men who were struck, one was a father attending the event to see his daughter graduate. He was struck in the head, suffering a fractured skull and a brain bleed.\n\nThe 19-year-old victim had a gunshot wound to his right leg and was found nearby in a vehicle.\n\nSaid’s gun, which was fund behind a bush, had been fitted with a “switch” that allows it to convert to a machinegun. Casings from the gun were found linked to four other shootings in the Twin Cities area between September 2024 and May 2025.\n\n“What should have been a joyful celebration ended in violence because the defendant chose to carry an illegally converted machine gun and open fire in a crowded public setting,” said United States Attorney Daniel N. Rosen.\n\n“The Court rightly imposed an above-guidelines sentence that reflects the seriousness of this offense, provides just punishment for the harm inflicted on innocent victims, and sends a clear message that this kind of reckless gun violence will be met with significant consequences.”",
+        "Source_URL": "https://bringmethenews.com/minnesota-news/man-sentenced-to-over-8-years-in-prison-for-high-school-graduation-shooting"
+      },
+      "posted": false,
+      "posted_at": null
     },
     {
       "data": {
