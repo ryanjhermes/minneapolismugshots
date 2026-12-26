@@ -1,47 +1,8 @@
 {
-  "created_at": "2026-12-25T05:14:14.036900-06:00",
+  "created_at": "2026-12-26T04:44:23.889412-06:00",
   "total_inmates": 14,
-  "posted_count": 6,
+  "posted_count": 3,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "SMITH, GRACE KATHLEEN",
-        "Charge 1": "DRUGS - 2ND DEGREE - POSSESS 6 GRAMS OR MORE; 50 DOSAGE UNITS OR MORE; FENTANYL OR HEROIN; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
-        "Bail": "$30,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_SMITH_GRACE_KATHLEEN.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/24/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-24T12:40:15.642812-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "DUCAT, SAMUEL TOWNE",
-        "Charge 1": "OTHER COUNTY/GM & MISD",
-        "Bail": "$600.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_DUCAT_SAMUEL_TOWNE.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/24/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-24T17:25:58.659789-06:00",
-      "id": 2
-    },
-    {
-      "data": {
-        "Full Name": "CARDENAS PIZZARO, LUIS VICENTE",
-        "Charge 1": "FLEEING A POLICE OFFICER IN MV",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_CARDENAS_PIZZARO_LUIS_VICENTE.jpg",
-        "Severity": "",
-        "Booking_Date": "12/24/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-24T23:47:12.716725-06:00",
-      "id": 3
-    },
     {
       "data": {
         "Full Name": "DECOTEAU, FLORENCE ROSE",
@@ -49,12 +10,11 @@
         "Bail": "$10,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_DECOTEAU_FLORENCE_ROSE.jpg",
         "Severity": "Misdemeanor",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_DECOTEAU_FLORENCE_ROSE.mp4"
+        "Booking_Date": "12/25/2026"
       },
       "posted": true,
       "posted_at": "2026-12-25T12:41:26.083774-06:00",
-      "id": 4
+      "id": 1
     },
     {
       "data": {
@@ -63,12 +23,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_NELSON_TRAVISE_MOTAGUE.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_NELSON_TRAVISE_MOTAGUE.mp4"
+        "Booking_Date": "12/25/2026"
       },
       "posted": true,
       "posted_at": "2026-12-25T17:25:04.588949-06:00",
-      "id": 5
+      "id": 2
     },
     {
       "data": {
@@ -77,15 +36,14 @@
         "Bail": "$11,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_GRANGER_BRIANA_MICHELLE.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_GRANGER_BRIANA_MICHELLE.mp4"
+        "Booking_Date": "12/25/2026"
       },
       "posted": true,
       "posted_at": "2026-12-25T23:41:31.125587-06:00",
-      "id": 6
+      "id": 3
     },
     {
-      "id": 14,
+      "id": 4,
       "data": {
         "Full Name": "SAID, HAMZA",
         "Charge 1": "UNLAWFUL POSSESSION OF A MACHINE GUN",
@@ -95,20 +53,49 @@
         "Booking_Date": "12/26/2026",
         "Description": "The 22-year-old opened fire outside the Wayzata High School graduation.",
         "Story": "A man has been sentenced to more than eight years in prison after opening fire outside the Wayzata High School graduation.\n\nThe U.S. Attorney’s Office of Minnesota announced that Hamza Said, 22, of Minneapolis, was sentenced to 100 months this week for unlawful possession of a machine gun, which came after he opened fire outside Mariucci Arena at the University of Minnesota on May 30, 2025.\n\nThe arena was hosting the graduation ceremony when several young men began arguing outside the arena shortly after the event had ended. Said then opened fire, injuring two men aged 49 and 19, and sparking widespread panic in the area.\n\nOf the men who were struck, one was a father attending the event to see his daughter graduate. He was struck in the head, suffering a fractured skull and a brain bleed.\n\nThe 19-year-old victim had a gunshot wound to his right leg and was found nearby in a vehicle.\n\nSaid’s gun, which was fund behind a bush, had been fitted with a “switch” that allows it to convert to a machinegun. Casings from the gun were found linked to four other shootings in the Twin Cities area between September 2024 and May 2025.\n\n“What should have been a joyful celebration ended in violence because the defendant chose to carry an illegally converted machine gun and open fire in a crowded public setting,” said United States Attorney Daniel N. Rosen.\n\n“The Court rightly imposed an above-guidelines sentence that reflects the seriousness of this offense, provides just punishment for the harm inflicted on innocent victims, and sends a clear message that this kind of reckless gun violence will be met with significant consequences.”",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/man-sentenced-to-over-8-years-in-prison-for-high-school-graduation-shooting"
+        "Source_URL": "https://bringmethenews.com/minnesota-news/man-sentenced-to-over-8-years-in-prison-for-high-school-graduation-shooting",
+        "Reel_File": "reels/mugshot_SAID_HAMZA.mp4"
       },
       "posted": false,
       "posted_at": null
     },
     {
       "data": {
-        "Full Name": "MAYES, TERRELL LAMONT",
-        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS",
+        "Full Name": "MOHAMED, ABDIRIZAK HUSSEIN",
+        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; GIVING PEACE OFFICER FALSE NAME-OF ANOTHER PERSON; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$5,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_MOHAMED_ABDIRIZAK_HUSSEIN.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_MOHAMED_ABDIRIZAK_HUSSEIN.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 5
+    },
+    {
+      "data": {
+        "Full Name": "WATTLEY, BRIAN STEPHON",
+        "Charge 1": "FLEEING A PEACE OFFICER IN A MOTOR VEHICLE",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_MAYES_TERRELL_LAMONT.jpg",
-        "Severity": "",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_MAYES_TERRELL_LAMONT.mp4"
+        "Mugshot_File": "mugshots/mugshot_WATTLEY_BRIAN_STEPHON.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_WATTLEY_BRIAN_STEPHON.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 6
+    },
+    {
+      "data": {
+        "Full Name": "JOHNSON, JAMAL KEVIN",
+        "Charge 1": "GIVING PEACE OFFICER FALSE NAME-OF ANOTHER PERSON; DANGEROUS WEAPONS-METAL KNUCKLES/SWITCH BLADE; TRESPASS-PREMISES OF ANOTHER-REFUSE TO DEPART",
+        "Bail": "$3,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_JOHNSON_JAMAL_KEVIN.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_JOHNSON_JAMAL_KEVIN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -116,13 +103,13 @@
     },
     {
       "data": {
-        "Full Name": "LEWIS, CUMIRE VIVIAN",
-        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_LEWIS_CUMIRE_VIVIAN.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_LEWIS_CUMIRE_VIVIAN.mp4"
+        "Full Name": "STENQUIST, CODY JOHN",
+        "Charge 1": "TRAFFIC - DWI - SECOND-DEGREE DRIVING WHILE IMPAIRED; 2 OR MORE AGGRAVATING FACTORS",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_STENQUIST_CODY_JOHN.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_STENQUIST_CODY_JOHN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -130,13 +117,13 @@
     },
     {
       "data": {
-        "Full Name": "ROSEMAN, CORTNEY JABRIEL",
-        "Charge 1": "WEAPONS; CONTROLLED SUBSTANCE/NARCOTICS",
+        "Full Name": "SIMMONS, MIKAEL DEVON",
+        "Charge 1": "WEAPONS-CARRY WEAPONS WITHOUT PERMIT",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_ROSEMAN_CORTNEY_JABRIEL.jpg",
+        "Mugshot_File": "mugshots/mugshot_SIMMONS_MIKAEL_DEVON.jpg",
         "Severity": "",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_ROSEMAN_CORTNEY_JABRIEL.mp4"
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_SIMMONS_MIKAEL_DEVON.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -144,13 +131,13 @@
     },
     {
       "data": {
-        "Full Name": "SLEKIE, WILLIAMSON NYA",
-        "Charge 1": "DOMESTIC ASSAULT BY STRANGULATION",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_SLEKIE_WILLIAMSON_NYA.jpg",
-        "Severity": "",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_SLEKIE_WILLIAMSON_NYA.mp4"
+        "Full Name": "HORAN, MICHELLE LEAH",
+        "Charge 1": "OTHER COUNTY/FELONY; DRUGS - 5TH DEG",
+        "Bail": "$5,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_HORAN_MICHELLE_LEAH.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_HORAN_MICHELLE_LEAH.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -158,13 +145,13 @@
     },
     {
       "data": {
-        "Full Name": "VASQUEZ, VAIL LILLYBETH",
-        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_VASQUEZ_VAIL_LILLYBETH.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_VASQUEZ_VAIL_LILLYBETH.mp4"
+        "Full Name": "LACLAIRE, HEATHER RAE",
+        "Charge 1": "OTHER COUNTY/FELONY; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
+        "Bail": "$25,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_LACLAIRE_HEATHER_RAE.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_LACLAIRE_HEATHER_RAE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -172,13 +159,13 @@
     },
     {
       "data": {
-        "Full Name": "VALADEZ, ROGELIO ESPINO",
-        "Charge 1": "FLEEING A POLICE OFFICER IN MV",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_VALADEZ_ROGELIO_ESPINO.jpg",
-        "Severity": "",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_VALADEZ_ROGELIO_ESPINO.mp4"
+        "Full Name": "OMWAMBA, JOSIAH BOTHA",
+        "Charge 1": "TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; 1 AGGRAVATING FACTOR",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_OMWAMBA_JOSIAH_BOTHA.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_OMWAMBA_JOSIAH_BOTHA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -186,17 +173,31 @@
     },
     {
       "data": {
-        "Full Name": "SALAAD, MASLAH ABDULLAAHI",
-        "Charge 1": "TRESPASS-PREMISES OF ANOTHER-REFUSE TO DEPART; TRESPASS-CROSS INTO OR ENTER PUBLIC OR PRIVATE AREA CORDONED OFF BY PEACE OFFICER; POSSESSION OF DRUG PARAPHERNALIA IN A PUBLIC PLACE",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_SALAAD_MASLAH_ABDULLAAHI.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/25/2026",
-        "Reel_File": "reels/mugshot_SALAAD_MASLAH_ABDULLAAHI.mp4"
+        "Full Name": "JONES, JAMELL DEMETRIUS",
+        "Charge 1": "DOMESTIC ASSAULT-FELONY; FALSE INFORMATION TO POLICE - NAME OF ANOTHER; VIOLATE NO CONTACT ORDER - WITHIN 10 YEARS OF THE FIRST OF TWO OR MORE CONVICTIONS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_JONES_JAMELL_DEMETRIUS.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_JONES_JAMELL_DEMETRIUS.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 13
+    },
+    {
+      "data": {
+        "Full Name": "DRAKE, RAVEL",
+        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$300.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_DRAKE_RAVEL.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/26/2026",
+        "Reel_File": "reels/mugshot_DRAKE_RAVEL.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 14
     }
   ]
 }
