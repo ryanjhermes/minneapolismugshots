@@ -1,50 +1,8 @@
 {
-  "created_at": "2026-12-27T04:51:15.807471-06:00",
+  "created_at": "2026-12-28T06:37:53.606038-06:00",
   "total_inmates": 13,
-  "posted_count": 6,
+  "posted_count": 3,
   "inmates": [
-    {
-      "id": 1,
-      "data": {
-        "Full Name": "SAID, HAMZA",
-        "Charge 1": "UNLAWFUL POSSESSION OF A MACHINE GUN",
-        "Bail": "",
-        "Mugshot_File": "mugshots/mugshot_SAID_HAMZA.jpg",
-        "Severity": "",
-        "Booking_Date": "12/26/2026",
-        "Description": "The 22-year-old opened fire outside the Wayzata High School graduation.",
-        "Story": "A man has been sentenced to more than eight years in prison after opening fire outside the Wayzata High School graduation.\n\nThe U.S. Attorney’s Office of Minnesota announced that Hamza Said, 22, of Minneapolis, was sentenced to 100 months this week for unlawful possession of a machine gun, which came after he opened fire outside Mariucci Arena at the University of Minnesota on May 30, 2025.\n\nThe arena was hosting the graduation ceremony when several young men began arguing outside the arena shortly after the event had ended. Said then opened fire, injuring two men aged 49 and 19, and sparking widespread panic in the area.\n\nOf the men who were struck, one was a father attending the event to see his daughter graduate. He was struck in the head, suffering a fractured skull and a brain bleed.\n\nThe 19-year-old victim had a gunshot wound to his right leg and was found nearby in a vehicle.\n\nSaid’s gun, which was fund behind a bush, had been fitted with a “switch” that allows it to convert to a machinegun. Casings from the gun were found linked to four other shootings in the Twin Cities area between September 2024 and May 2025.\n\n“What should have been a joyful celebration ended in violence because the defendant chose to carry an illegally converted machine gun and open fire in a crowded public setting,” said United States Attorney Daniel N. Rosen.\n\n“The Court rightly imposed an above-guidelines sentence that reflects the seriousness of this offense, provides just punishment for the harm inflicted on innocent victims, and sends a clear message that this kind of reckless gun violence will be met with significant consequences.”",
-        "Source_URL": "https://bringmethenews.com/minnesota-news/man-sentenced-to-over-8-years-in-prison-for-high-school-graduation-shooting"
-      },
-      "posted": true,
-      "posted_at": "2026-12-26T11:38:23.368364-06:00"
-    },
-    {
-      "data": {
-        "Full Name": "MOHAMED, ABDIRIZAK HUSSEIN",
-        "Charge 1": "DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; GIVING PEACE OFFICER FALSE NAME-OF ANOTHER PERSON; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
-        "Bail": "$5,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_MOHAMED_ABDIRIZAK_HUSSEIN.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/26/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-26T15:43:32.059776-06:00",
-      "id": 2
-    },
-    {
-      "data": {
-        "Full Name": "WATTLEY, BRIAN STEPHON",
-        "Charge 1": "FLEEING A PEACE OFFICER IN A MOTOR VEHICLE",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_WATTLEY_BRIAN_STEPHON.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/26/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-26T19:25:01.033171-06:00",
-      "id": 3
-    },
     {
       "data": {
         "Full Name": "GHOLSTON, RODERIC PARRION ANDRE JR",
@@ -52,12 +10,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_GHOLSTON_RODERIC_PARRION_ANDRE_JR.jpg",
         "Severity": "",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_GHOLSTON_RODERIC_PARRION_ANDRE_JR.mp4"
+        "Booking_Date": "12/27/2026"
       },
       "posted": true,
       "posted_at": "2026-12-27T11:59:35.538778-06:00",
-      "id": 4
+      "id": 1
     },
     {
       "data": {
@@ -66,12 +23,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_AMIGON_GIL_EDWIN.jpg",
         "Severity": "",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_AMIGON_GIL_EDWIN.mp4"
+        "Booking_Date": "12/27/2026"
       },
       "posted": true,
       "posted_at": "2026-12-27T16:06:56.119686-06:00",
-      "id": 5
+      "id": 2
     },
     {
       "data": {
@@ -80,22 +36,63 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_MARTINEZ_ARTURO.jpg",
         "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_MARTINEZ_ARTURO.mp4"
+        "Booking_Date": "12/27/2026"
       },
       "posted": true,
       "posted_at": "2026-12-27T20:06:18.847887-06:00",
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "RATLIFF, LATISHA ANITA",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
+        "Bail": "$150,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_RATLIFF_LATISHA_ANITA.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_RATLIFF_LATISHA_ANITA.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 4
+    },
+    {
+      "data": {
+        "Full Name": "AHMED, FAYO ABRAHIM",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$3,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_AHMED_FAYO_ABRAHIM.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_AHMED_FAYO_ABRAHIM.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 5
+    },
+    {
+      "data": {
+        "Full Name": "GRAFF, AUSTIN ALLEN",
+        "Charge 1": "OBSTRUCTING LEGAL PROCESS",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_GRAFF_AUSTIN_ALLEN.jpg",
+        "Severity": "",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_GRAFF_AUSTIN_ALLEN.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 6
     },
     {
       "data": {
-        "Full Name": "PIZA GONZALEZ, WILLIAM",
-        "Charge 1": "WEAPONS; WEAPONS-REMOVE/ALTER FIREARMS SERIAL NUMBER",
+        "Full Name": "GEBREHIWOT, SIMON BERIHU",
+        "Charge 1": "OTHER COUNTY/FELONY",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_PIZA_GONZALEZ_WILLIAM.jpg",
-        "Severity": "",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_PIZA_GONZALEZ_WILLIAM.mp4"
+        "Mugshot_File": "mugshots/mugshot_GEBREHIWOT_SIMON_BERIHU.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_GEBREHIWOT_SIMON_BERIHU.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -103,13 +100,13 @@
     },
     {
       "data": {
-        "Full Name": "BENSON, LOWELL SAVANTAE",
-        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
-        "Bail": "$4,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_BENSON_LOWELL_SAVANTAE.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_BENSON_LOWELL_SAVANTAE.mp4"
+        "Full Name": "FREEMAN, JEREMIAH JAMES",
+        "Charge 1": "ASSAULT-5TH DEG-2/MORE PREV CONVICT IN 3 YEARS; OTHER COUNTY/GM & MISD",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_FREEMAN_JEREMIAH_JAMES.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_FREEMAN_JEREMIAH_JAMES.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -117,13 +114,13 @@
     },
     {
       "data": {
-        "Full Name": "DOMINGUEZ MEDINA, BRAD",
-        "Charge 1": "DRUGS - 5TH DEG",
+        "Full Name": "BASSWOOD, REX ALLEN",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ANY AMOUNT SCHEDULE I/II DRUGS/METABOLITE; NOT CANNABIS/HEMP; TRAFFIC-DL-DRIVING AFTER CANCELLATION-INIMICAL TO PUBLIC SAFETY",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_DOMINGUEZ_MEDINA_BRAD.jpg",
-        "Severity": "",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_DOMINGUEZ_MEDINA_BRAD.mp4"
+        "Mugshot_File": "mugshots/mugshot_BASSWOOD_REX_ALLEN.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_BASSWOOD_REX_ALLEN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -131,13 +128,13 @@
     },
     {
       "data": {
-        "Full Name": "PAPISH, DEBBIE JANE",
-        "Charge 1": "GIVE PEACE OFFICER FALSE NAME/BIRTHDATE/ID CARD; TRESPASS-PREMISES OF ANOTHER-REFUSE TO DEPART",
-        "Bail": "$1,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_PAPISH_DEBBIE_JANE.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_PAPISH_DEBBIE_JANE.mp4"
+        "Full Name": "WALKER, JOHN BOBBY",
+        "Charge 1": "DRUGS - 5TH DEG",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_WALKER_JOHN_BOBBY.jpg",
+        "Severity": "",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_WALKER_JOHN_BOBBY.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -145,13 +142,13 @@
     },
     {
       "data": {
-        "Full Name": "MCDOUGLE, JUSTIN LEMONT",
-        "Charge 1": "DRIVING AFTER CANCELLATION IPS",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_MCDOUGLE_JUSTIN_LEMONT.jpg",
+        "Full Name": "BROWN, JODI KAYE",
+        "Charge 1": "DOMESTIC ASSAULT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_BROWN_JODI_KAYE.jpg",
         "Severity": "",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_MCDOUGLE_JUSTIN_LEMONT.mp4"
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_BROWN_JODI_KAYE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -159,13 +156,13 @@
     },
     {
       "data": {
-        "Full Name": "RHEINECK, TRAVIS JEROME JR",
-        "Charge 1": "FLEEING A POLICE OFFICER IN MV",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_RHEINECK_TRAVIS_JEROME_JR.jpg",
-        "Severity": "",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_RHEINECK_TRAVIS_JEROME_JR.mp4"
+        "Full Name": "WACHIRA, ANGELA MUMBI",
+        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; 1 AGGRAVATING FACTOR; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_WACHIRA_ANGELA_MUMBI.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_WACHIRA_ANGELA_MUMBI.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -173,13 +170,13 @@
     },
     {
       "data": {
-        "Full Name": "PADDOCK, REAGAN JAMES",
-        "Charge 1": "TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; 1 AGGRAVATING FACTOR",
-        "Bail": "$12,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_PADDOCK_REAGAN_JAMES.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "12/27/2026",
-        "Reel_File": "reels/mugshot_PADDOCK_REAGAN_JAMES.mp4"
+        "Full Name": "MAULL, COREY LASHON",
+        "Charge 1": "DRIVING AFTER CANCELLATION IPS",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_MAULL_COREY_LASHON.jpg",
+        "Severity": "",
+        "Booking_Date": "12/28/2026",
+        "Reel_File": "reels/mugshot_MAULL_COREY_LASHON.mp4"
       },
       "posted": false,
       "posted_at": null,
