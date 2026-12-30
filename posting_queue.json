@@ -1,7 +1,7 @@
 {
   "created_at": "2026-12-29T05:48:14.424379-06:00",
   "total_inmates": 10,
-  "posted_count": 3,
+  "posted_count": 4,
   "inmates": [
     {
       "data": {
@@ -53,8 +53,8 @@
         "Booking_Date": "12/29/2026",
         "Reel_File": "reels/mugshot_OUSLEY_LACHICA_KAMEL.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2026-12-29T19:18:03.883004-06:00",
       "id": 4
     },
     {
