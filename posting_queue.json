@@ -1,34 +1,8 @@
 {
-  "created_at": "2026-12-29T05:48:14.424379-06:00",
-  "total_inmates": 10,
-  "posted_count": 4,
+  "created_at": "2026-12-30T05:26:18.103965-06:00",
+  "total_inmates": 12,
+  "posted_count": 2,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "RATLIFF, LATISHA ANITA",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL; TRAFFIC - DWI - OPERATE MOTOR VEHICLE - ALCOHOL CONCENTRATION 0.08 WITHIN 2 HOURS",
-        "Bail": "$150,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_RATLIFF_LATISHA_ANITA.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/28/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-28T16:19:15.928308-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "AHMED, FAYO ABRAHIM",
-        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
-        "Bail": "$3,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_AHMED_FAYO_ABRAHIM.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/28/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-28T22:38:32.823237-06:00",
-      "id": 2
-    },
     {
       "data": {
         "Full Name": "STONE, NICHOLAS XAVIER",
@@ -36,12 +10,11 @@
         "Bail": "$0.00 NO BAIL REQUIRED",
         "Mugshot_File": "mugshots/mugshot_STONE_NICHOLAS_XAVIER.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_STONE_NICHOLAS_XAVIER.mp4"
+        "Booking_Date": "12/29/2026"
       },
       "posted": true,
       "posted_at": "2026-12-29T13:52:55.070905-06:00",
-      "id": 3
+      "id": 1
     },
     {
       "data": {
@@ -50,22 +23,49 @@
         "Bail": "$50,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_OUSLEY_LACHICA_KAMEL.jpg",
         "Severity": "Felony",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_OUSLEY_LACHICA_KAMEL.mp4"
+        "Booking_Date": "12/29/2026"
       },
       "posted": true,
       "posted_at": "2026-12-29T19:18:03.883004-06:00",
+      "id": 2
+    },
+    {
+      "data": {
+        "Full Name": "WILLIAMS, CURTIS CORTEZ",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_WILLIAMS_CURTIS_CORTEZ.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_WILLIAMS_CURTIS_CORTEZ.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "PARTINGTON, DESIREE LYNN",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_PARTINGTON_DESIREE_LYNN.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_PARTINGTON_DESIREE_LYNN.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 4
     },
     {
       "data": {
-        "Full Name": "ABDI, IBRAHIM SAID",
-        "Charge 1": "TRESPASS-RETURN TO PROPERTY WITHIN ONE YEAR",
+        "Full Name": "CHAMBERS, KAYSHAWN IVORY ARMON",
+        "Charge 1": "CONTROLLED SUBSTANCE/NARCOTICS",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_ABDI_IBRAHIM_SAID.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_ABDI_IBRAHIM_SAID.mp4"
+        "Mugshot_File": "mugshots/mugshot_CHAMBERS_KAYSHAWN_IVORY_ARMON.jpg",
+        "Severity": "",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_CHAMBERS_KAYSHAWN_IVORY_ARMON.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -73,13 +73,13 @@
     },
     {
       "data": {
-        "Full Name": "TORREY, NICKOLAS LESLIE",
-        "Charge 1": "TRESPASS-RETURN TO PROPERTY WITHIN ONE YEAR; TRESPASS-ENTER LOCKED/POSTED CONSTRUCTION SITE",
-        "Bail": "$300.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_TORREY_NICKOLAS_LESLIE.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_TORREY_NICKOLAS_LESLIE.mp4"
+        "Full Name": "SWANSON, SHAINA OLIVIA",
+        "Charge 1": "THEFT-TAKE/DRIVE MOTOR VEHICLE-NO OWNER CONSENT; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_SWANSON_SHAINA_OLIVIA.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_SWANSON_SHAINA_OLIVIA.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -87,13 +87,13 @@
     },
     {
       "data": {
-        "Full Name": "HALLIBURTON, AKEEME HANSOME LYNARD",
-        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_HALLIBURTON_AKEEME_HANSOME_LYNARD.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_HALLIBURTON_AKEEME_HANSOME_LYNARD.mp4"
+        "Full Name": "CHICAIZA-SUNTA, CESAR OSWALDO",
+        "Charge 1": "OTHER COUNTY/GM & MISD; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$1,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_CHICAIZA-SUNTA_CESAR_OSWALDO.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_CHICAIZA-SUNTA_CESAR_OSWALDO.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -101,13 +101,13 @@
     },
     {
       "data": {
-        "Full Name": "MEEKS, WESLEY ALLEN",
-        "Charge 1": "THREATS OF VIOLENCE - RECKLESS DISREGARD RISK; DRUGS - 1ST DEGREE - SALE - 17 GRAMS OR MORE-COCAINE OR METH W/IN 90-DAY PERIOD; DRUGS - 1ST DEGREE - POSSESS 50 GRAMS OR MORE - COCAINE OR METHAMPHETAMINE",
-        "Bail": "$50,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_MEEKS_WESLEY_ALLEN.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_MEEKS_WESLEY_ALLEN.mp4"
+        "Full Name": "CHICAIZA-SUNTA, CESAR OSWALDO",
+        "Charge 1": "OTHER COUNTY/GM & MISD; THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
+        "Bail": "$1,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_CHICAIZA-SUNTA_CESAR_OSWALDO.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_CHICAIZA-SUNTA_CESAR_OSWALDO.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -115,13 +115,13 @@
     },
     {
       "data": {
-        "Full Name": "HICKS-BOLTON, CHARLES DEVION",
-        "Charge 1": "DOMESTIC ASSAULT",
+        "Full Name": "SEVERSON, DAMON LEONARD",
+        "Charge 1": "VIOLATION OF A RESTRAINING ORDER",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_HICKS-BOLTON_CHARLES_DEVION.jpg",
+        "Mugshot_File": "mugshots/mugshot_SEVERSON_DAMON_LEONARD.jpg",
         "Severity": "",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_HICKS-BOLTON_CHARLES_DEVION.mp4"
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_SEVERSON_DAMON_LEONARD.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -129,17 +129,45 @@
     },
     {
       "data": {
-        "Full Name": "STEWART, MICHAEL ANDREW",
-        "Charge 1": "FLEEING A POLICE OFFICER IN MV",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_STEWART_MICHAEL_ANDREW.jpg",
-        "Severity": "",
-        "Booking_Date": "12/29/2026",
-        "Reel_File": "reels/mugshot_STEWART_MICHAEL_ANDREW.mp4"
+        "Full Name": "MOHAMUD, KHADAR ABDULLE",
+        "Charge 1": "FLEEING A PEACE OFFICER BY A MEANS OTHER THAN A MOTOR VEHICLE; OBSTRUCT LEGAL PROCESS-LAWFUL EXECUTION LEGAL PROCESS",
+        "Bail": "$300.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_MOHAMUD_KHADAR_ABDULLE.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_MOHAMUD_KHADAR_ABDULLE.mp4"
       },
       "posted": false,
       "posted_at": null,
       "id": 10
+    },
+    {
+      "data": {
+        "Full Name": "WALKER, JOSHUA JAMES",
+        "Charge 1": "THREATS OF VIOLENCE",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_WALKER_JOSHUA_JAMES.jpg",
+        "Severity": "",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_WALKER_JOSHUA_JAMES.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 11
+    },
+    {
+      "data": {
+        "Full Name": "CARROLL, MICHAEL ALAN",
+        "Charge 1": "ASSAULT-5TH DEGREE-FEAR OF BODILY HARM OR DEATH",
+        "Bail": "$30,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_CARROLL_MICHAEL_ALAN.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "12/30/2026",
+        "Reel_File": "reels/mugshot_CARROLL_MICHAEL_ALAN.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 12
     }
   ]
 }
