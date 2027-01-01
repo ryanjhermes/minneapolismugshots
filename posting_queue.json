@@ -1,7 +1,7 @@
 {
   "created_at": "2027-01-01T06:00:12.524416-06:00",
   "total_inmates": 12,
-  "posted_count": 2,
+  "posted_count": 3,
   "inmates": [
     {
       "data": {
@@ -39,8 +39,8 @@
         "Booking_Date": "01/01/2027",
         "Reel_File": "reels/mugshot_CLARK_REAGAN_LYNN.mp4"
       },
-      "posted": false,
-      "posted_at": null,
+      "posted": true,
+      "posted_at": "2027-01-01T13:44:54.413734-06:00",
       "id": 3
     },
     {
