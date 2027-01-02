@@ -1,34 +1,8 @@
 {
-  "created_at": "2027-01-01T06:00:12.524416-06:00",
+  "created_at": "2027-01-02T04:59:23.825898-06:00",
   "total_inmates": 12,
-  "posted_count": 4,
+  "posted_count": 2,
   "inmates": [
-    {
-      "data": {
-        "Full Name": "GARCIA, ANTHONY LUIS",
-        "Charge 1": "DRUGS - 5TH DEG",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_GARCIA_ANTHONY_LUIS.jpg",
-        "Severity": "",
-        "Booking_Date": "12/31/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-31T13:47:11.756580-06:00",
-      "id": 1
-    },
-    {
-      "data": {
-        "Full Name": "ADEN, MOHAMED KHALIF",
-        "Charge 1": "THEFT-TAKE/USE/TRANSFER MOVABLE PROP-NO CONSENT",
-        "Bail": "$10,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_ADEN_MOHAMED_KHALIF.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "12/31/2026"
-      },
-      "posted": true,
-      "posted_at": "2026-12-31T19:21:49.078295-06:00",
-      "id": 2
-    },
     {
       "data": {
         "Full Name": "CLARK, REAGAN LYNN",
@@ -36,12 +10,11 @@
         "Bail": "No bail information",
         "Mugshot_File": "mugshots/mugshot_CLARK_REAGAN_LYNN.jpg",
         "Severity": "",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_CLARK_REAGAN_LYNN.mp4"
+        "Booking_Date": "01/01/2027"
       },
       "posted": true,
       "posted_at": "2027-01-01T13:44:54.413734-06:00",
-      "id": 3
+      "id": 1
     },
     {
       "data": {
@@ -50,22 +23,49 @@
         "Bail": "$20,000.00 BAIL/BOND W/O CR",
         "Mugshot_File": "mugshots/mugshot_BROWN_COLIONE_VALENTINO.jpg",
         "Severity": "Felony",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_BROWN_COLIONE_VALENTINO.mp4"
+        "Booking_Date": "01/01/2027"
       },
       "posted": true,
       "posted_at": "2027-01-01T19:11:41.452674-06:00",
+      "id": 2
+    },
+    {
+      "data": {
+        "Full Name": "JACKSON, VENISHA MADELINE",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-INTENTIONALLY INFLICTS/ATTEMPTS TO INFLICT BODILY HARM ON ANOTHER; DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH; DISORDERLY CONDUCT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_JACKSON_VENISHA_MADELINE.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_JACKSON_VENISHA_MADELINE.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
+      "id": 3
+    },
+    {
+      "data": {
+        "Full Name": "RIVERA CAMACHO, FRANCISCO JANIEL",
+        "Charge 1": "ASSAULT 4TH DEGREE; DRUGS - 5TH DEGREE - POSSESS SCHEDULE 1,2,3,4 OR PARAPHERNALIA RESIDUAL - NOT CANNABIS/HEMP",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_RIVERA_CAMACHO_FRANCISCO_JANIEL.jpg",
+        "Severity": "Felony",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_RIVERA_CAMACHO_FRANCISCO_JANIEL.mp4"
+      },
+      "posted": false,
+      "posted_at": null,
       "id": 4
     },
     {
       "data": {
-        "Full Name": "PRICE, SABRINA SHERICE",
-        "Charge 1": "OTHER COUNTY/FELONY",
-        "Bail": "$40,000.00 BAIL/BOND W/O CR",
-        "Mugshot_File": "mugshots/mugshot_PRICE_SABRINA_SHERICE.jpg",
+        "Full Name": "BROWN, EUGENE EILLIS JR",
+        "Charge 1": "DEPARTMENT OF CORRECTIONS; OTHER COUNTY/GM & MISD",
+        "Bail": "$1,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_BROWN_EUGENE_EILLIS_JR.jpg",
         "Severity": "Felony",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_PRICE_SABRINA_SHERICE.mp4"
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_BROWN_EUGENE_EILLIS_JR.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -73,13 +73,13 @@
     },
     {
       "data": {
-        "Full Name": "SENGSOUVANNA, SCOTT VATHANA",
-        "Charge 1": "DRUGS - 3RD DEGREE - POSSESS 10 GRAMS OR MORE A NARCOTIC DRUG OTHER THAN HEROIN OR FENTANYL",
+        "Full Name": "AKOGO, EROS STEPHAN",
+        "Charge 1": "ASSAULT IN THE FIFTH DEGREE",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_SENGSOUVANNA_SCOTT_VATHANA.jpg",
-        "Severity": "Felony",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_SENGSOUVANNA_SCOTT_VATHANA.mp4"
+        "Mugshot_File": "mugshots/mugshot_AKOGO_EROS_STEPHAN.jpg",
+        "Severity": "",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_AKOGO_EROS_STEPHAN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -87,13 +87,13 @@
     },
     {
       "data": {
-        "Full Name": "PARKER, DEBRA",
-        "Charge 1": "DOMESTIC ASSAULT; TRESPASS-PREMISES OF ANOTHER-REFUSE TO DEPART",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_PARKER_DEBRA.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_PARKER_DEBRA.mp4"
+        "Full Name": "SIDNEY, SUAVAY PIERRE",
+        "Charge 1": "DOMESTIC ASSAULT",
+        "Bail": "No bail information",
+        "Mugshot_File": "mugshots/mugshot_SIDNEY_SUAVAY_PIERRE.jpg",
+        "Severity": "",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_SIDNEY_SUAVAY_PIERRE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -101,13 +101,13 @@
     },
     {
       "data": {
-        "Full Name": "SMITH, TAVEON BENJAMIN TYRONE",
-        "Charge 1": "MACHINE GUNS AND SHORT-BARRELED SHOTGUNS",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_SMITH_TAVEON_BENJAMIN_TYRONE.jpg",
-        "Severity": "",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_SMITH_TAVEON_BENJAMIN_TYRONE.mp4"
+        "Full Name": "VALDEZ LARA, RICARDO ALAN",
+        "Charge 1": "DWI - FOURTH-DEGREE DRIVING WHILE IMPAIRED; DESCRIBED",
+        "Bail": "$0.00 NO BAIL REQUIRED",
+        "Mugshot_File": "mugshots/mugshot_VALDEZ_LARA_RICARDO_ALAN.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_VALDEZ_LARA_RICARDO_ALAN.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -115,13 +115,13 @@
     },
     {
       "data": {
-        "Full Name": "AGUILA, JOHN",
-        "Charge 1": "OTHER STATE",
+        "Full Name": "HALL, NIKO RODRIGUEZ",
+        "Charge 1": "OTHER COUNTY/FELONY",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_AGUILA_JOHN.jpg",
+        "Mugshot_File": "mugshots/mugshot_HALL_NIKO_RODRIGUEZ.jpg",
         "Severity": "Felony",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_AGUILA_JOHN.mp4"
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_HALL_NIKO_RODRIGUEZ.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -129,13 +129,13 @@
     },
     {
       "data": {
-        "Full Name": "BIKA, AMAR SINGH",
-        "Charge 1": "TRAFFIC - DWI - OPERATE MOTOR VEHICLE UNDER INFLUENCE OF ALCOHOL",
-        "Bail": "$0.00 NO BAIL REQUIRED",
-        "Mugshot_File": "mugshots/mugshot_BIKA_AMAR_SINGH.jpg",
-        "Severity": "Misdemeanor",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_BIKA_AMAR_SINGH.mp4"
+        "Full Name": "CHA, BRUCE LEE",
+        "Charge 1": "TRAFFIC - DWI - SECOND-DEGREE DRIVING WHILE IMPAIRED; 2 OR MORE AGGRAVATING FACTORS",
+        "Bail": "$12,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_CHA_BRUCE_LEE.jpg",
+        "Severity": "Gross Misdemeanor",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_CHA_BRUCE_LEE.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -143,13 +143,13 @@
     },
     {
       "data": {
-        "Full Name": "EWING, JABARI DARON",
-        "Charge 1": "TRAFFIC - DWI - THIRD-DEGREE DRIVING WHILE IMPAIRED; REFUSE TO SUBMIT TO CHEMICAL TEST",
+        "Full Name": "DAHER, OMAR ELMI",
+        "Charge 1": "DRUGS - 5TH DEG",
         "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_EWING_JABARI_DARON.jpg",
-        "Severity": "Gross Misdemeanor",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_EWING_JABARI_DARON.mp4"
+        "Mugshot_File": "mugshots/mugshot_DAHER_OMAR_ELMI.jpg",
+        "Severity": "",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_DAHER_OMAR_ELMI.mp4"
       },
       "posted": false,
       "posted_at": null,
@@ -157,13 +157,13 @@
     },
     {
       "data": {
-        "Full Name": "GRAB, JESSICA JUNE",
-        "Charge 1": "RESTRICTED DL VIOLATION",
-        "Bail": "No bail information",
-        "Mugshot_File": "mugshots/mugshot_GRAB_JESSICA_JUNE.jpg",
-        "Severity": "",
-        "Booking_Date": "01/01/2027",
-        "Reel_File": "reels/mugshot_GRAB_JESSICA_JUNE.mp4"
+        "Full Name": "PITTS, DOMINIQUE ISAIAH",
+        "Charge 1": "DOMESTIC ASSAULT-MISDEMEANOR-COMMITS ACT TO CAUSE FEAR OF IMMEDIATE BODILY HARM OR DEATH",
+        "Bail": "$10,000.00 BAIL/BOND W/O CR",
+        "Mugshot_File": "mugshots/mugshot_PITTS_DOMINIQUE_ISAIAH.jpg",
+        "Severity": "Misdemeanor",
+        "Booking_Date": "01/02/2027",
+        "Reel_File": "reels/mugshot_PITTS_DOMINIQUE_ISAIAH.mp4"
       },
       "posted": false,
       "posted_at": null,
